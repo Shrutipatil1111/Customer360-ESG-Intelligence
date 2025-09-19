@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: customer_engagement
+    description: >
+      Aggregates campaign responsiveness and web activity to classify
+      customer engagement levels for segmentation and targeting.
+
+    tags: ["customer360", "engagement", "campaign", "web"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier
+        tests:
+          - not_null
+          - unique
+
+      - name: total_campaign_responses
+        description: Count of campaign responses
+
+      - name: avg_response_score
+        description: Average response score across campaigns
+
+      - name: web_session_count
+        description: Number of distinct web sessions
+
+      - name: avg_session_duration
+        description: Average session duration in minutes
+
+      - name: engagement_tier
+        description: Classification of customer engagement level
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Low", "Medium", "High"]

@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: customer_segments
+    description: >
+      Assigns RFM scores and segments to each customer based on recency,
+      frequency, and monetary value of transactions.
+
+    tags: ["rfm", "segmentation", "customer360"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier for each customer
+        tests:
+          - not_null
+          - unique
+
+      - name: recency_score
+        description: Score based on how recently the customer transacted
+        tests:
+          - not_null
+
+      - name: frequency_score
+        description: Score based on how often the customer transacts
+        tests:
+          - not_null
+
+      - name: monetary_score
+        description: Score based on total spend
+        tests:
+          - not_null
+
+      - name: rfm_score
+        description: Composite score (recency + frequency + monetary)
+
+      - name: rfm_segment
+        description: Segment label based on RFM score (e.g. Platinum, Gold)

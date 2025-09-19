@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: customer_360_enriched
+    description: >
+      Enriched customer view combining core attributes, behavioral metrics, RFM scores, and ESG flags.
+      Used for segmentation, churn modeling, and executive dashboards.
+
+    tags: ["customer360", "rfm", "enriched", "portfolio"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier for each customer
+        tests:
+          - not_null
+          - unique
+
+      - name: engagement_score
+        description: Weighted behavioral metric based on campaigns, sessions, and spend
+        tests:
+          - not_null
+
+      - name: resolution_rate
+        description: Ratio of resolved support tickets to total tickets
+
+      - name: esg_risk_flag
+        description: True if ESG score is below threshold
+
+      - name: rfm_score
+        description: Composite loyalty score (Recency + Frequency + Monetary)
+
+      - name: rfm_segment
+        description: Tier label based on RFM score (Platinum, Gold, etc.)

@@ -1,0 +1,1001 @@
+customer_id,name,age,gender,location,esg_score,risk_segment
+CUST00001,Marvin Robinson,46,Male,Hannahmouth,37.45,High
+CUST00002,Sandra Clark,38,Male,Maryville,73.2,Low
+CUST00003,Carrie Humphrey,40,Male,Lake Jamie,44.58,Medium
+CUST00004,Sheri Williams,53,Female,Jacobsonport,45.92,Medium
+CUST00005,John Hines,39,Male,Port Johnmouth,70.81,Low
+CUST00006,Angela Allen,61,Female,Michaelhaven,96.99,Low
+CUST00007,Robert Mahoney,38,Male,Fordland,21.23,High
+CUST00008,Gerald Griffin,39,Male,North Shaunshire,30.42,High
+CUST00009,Michael Ochoa,66,Male,Reyesport,43.19,Medium
+CUST00010,Derek Davenport,59,Female,Lake Amber,61.19,Medium
+CUST00011,Jeanne Cline,33,Male,East Kevinchester,29.21,High
+CUST00012,Darren Torres,64,Female,Jasonview,45.61,Medium
+CUST00013,Rodney Pearson,69,Female,New Pedrochester,19.97,High
+CUST00014,Paul Bryant,54,Male,New Joshuaside,46.68,Medium
+CUST00015,Christopher Pacheco,26,Male,Lake Jerry,68.03,Medium
+CUST00016,Brandi Arias DVM,42,Female,Andremouth,1.33,High
+CUST00017,Evan Flores,26,Female,Jameston,56.33,Medium
+CUST00018,Daniel Baldwin,37,Female,North Deanna,9.77,High
+CUST00019,Ashley Young,24,Female,Whiteshire,44.02,Medium
+CUST00020,Jennifer Garza,64,Male,Johnshire,49.52,Medium
+CUST00021,Tiffany Turner,53,Female,North Melodyland,90.93,Low
+CUST00022,Mrs. Rachel Baker,19,Female,Duanechester,66.25,Medium
+CUST00023,Kyle Brandt,59,Female,East Mariemouth,52.01,Medium
+CUST00024,Terry Johnson,35,Female,Davidview,18.49,High
+CUST00025,Joshua Schmitt,27,Female,South Maria,44.98,Medium
+CUST00026,Emily Parker,48,Female,Rodneyville,92.67,Low
+CUST00027,Nichole Mcbride,31,Male,Christensenport,32.65,High
+CUST00028,Rachel Bennett,57,Male,Lake Mariahaven,52.08,Medium
+CUST00029,Mrs. Teresa Frazier DDS,35,Male,Patrickmouth,38.87,High
+CUST00030,Ricky Warren,43,Male,Martinezborough,82.87,Low
+CUST00031,John Mejia,62,Male,Morenochester,28.09,High
+CUST00032,Lauren Parker,62,Male,Burnsville,29.63,High
+CUST00033,Julie Moore,26,Female,West Richard,1.56,High
+CUST00034,Patricia Thomas,25,Female,West Brianville,39.49,High
+CUST00035,Jennifer Bradley,68,Male,Parksborough,1.41,High
+CUST00036,Holly Crawford,52,Male,Walkershire,71.13,Low
+CUST00037,Bill Castro,59,Male,East Richardborough,60.6,Medium
+CUST00038,Kyle Maldonado,45,Male,Lake Heatherport,65.11,Medium
+CUST00039,Julia Fisher,29,Female,Maldonadoside,85.0,Low
+CUST00040,Stacy Decker,40,Female,Shannonburgh,9.54,High
+CUST00041,Marie Klein,52,Female,North Bradley,32.52,High
+CUST00042,Tammy Turner,44,Male,West Richardborough,63.76,Medium
+CUST00043,Gabriela Ray,54,Male,Ryantown,47.22,Medium
+CUST00044,Jessica Guerrero,18,Male,Stephenborough,71.32,Low
+CUST00045,Kristin Mcdonald,31,Male,Smithland,56.13,Medium
+CUST00046,Johnathan Robbins,32,Male,West Jacqueline,4.04,High
+CUST00047,David Barton,30,Male,Carterchester,11.09,High
+CUST00048,Charles Blake,56,Male,West Joborough,3.14,High
+CUST00049,Tamara Bell,49,Female,Randallfort,31.44,High
+CUST00050,Tina Mccarty,40,Male,Davidbury,90.76,Low
+CUST00051,Tina Hoffman,60,Male,New Curtis,41.04,Medium
+CUST00052,Diane Garcia,49,Male,Lake Johnport,22.88,High
+CUST00053,Deanna Morris,39,Female,Codyberg,28.98,High
+CUST00054,William Byrd,62,Female,Oliviatown,92.97,Low
+CUST00055,David Clark DVM,23,Female,Lauraburgh,63.34,Medium
+CUST00056,Gregory Mills,61,Female,North Kyleshire,80.37,Low
+CUST00057,Melissa Patterson,28,Female,South Ashley,89.26,Low
+CUST00058,Claudia Brown,45,Male,Stephaniebury,80.74,Low
+CUST00059,Kathy Strickland,50,Male,North Heather,31.8,High
+CUST00060,Christine Lee,69,Male,North Nicoleville,22.79,High
+CUST00061,Kevin Thompson,56,Female,Thompsonfurt,86.07,Low
+CUST00062,Linda Lopez,26,Female,West Nicole,51.07,Medium
+CUST00063,Katherine Burch,68,Female,Catherinemouth,22.21,High
+CUST00064,Nicole Garcia,32,Male,Meganmouth,33.76,High
+CUST00065,Samantha Graham PhD,49,Female,Port Lisa,32.32,High
+CUST00066,Mrs. Lisa Davis,66,Female,Dawnfurt,70.3,Low
+CUST00067,Joseph Rose,69,Female,Parkport,97.18,Low
+CUST00068,Willie Browning,19,Male,Apriltown,25.18,High
+CUST00069,James Burgess,66,Female,Gomezmouth,30.09,High
+CUST00070,Kristi Adams,66,Female,East Michaelton,3.69,High
+CUST00071,Timothy Dixon,40,Male,East Caitlin,50.27,Medium
+CUST00072,Miranda Callahan,18,Male,New Ian,34.51,High
+CUST00073,Jennifer Huerta,61,Female,Port Leslieland,68.07,Medium
+CUST00074,Brent Campbell,49,Male,Dawnside,98.57,Low
+CUST00075,Kimberly Washington,28,Female,Lake Johnfort,67.21,Medium
+CUST00076,Erika Cunningham,55,Female,East Christinatown,23.76,High
+CUST00077,Natalie Mitchell,51,Female,Lake Jeremy,47.03,Medium
+CUST00078,Richard Forbes,65,Female,West Caroline,39.88,High
+CUST00079,Jennifer Stark,23,Female,Port Rachel,83.53,Low
+CUST00080,Gregory Rivera,37,Female,West Brandon,4.08,High
+CUST00081,Cameron Lopez,36,Female,Port Bianca,67.76,Medium
+CUST00082,Julia Shaw,36,Female,East Danielleview,51.21,Medium
+CUST00083,Carolyn Jackson,69,Male,Monicaland,64.52,Medium
+CUST00084,Dillon Byrd,56,Female,Scottburgh,69.09,Medium
+CUST00085,Casey Rogers,28,Female,North Robin,83.77,Low
+CUST00086,Elizabeth Olson,67,Male,South Alexander,73.52,Low
+CUST00087,Richard Graham,59,Male,Port Justinfort,54.14,Medium
+CUST00088,Samuel Harris,33,Female,South Cynthia,22.86,High
+CUST00089,Christina Chang,69,Female,Jennifermouth,98.22,Low
+CUST00090,Larry Thomas,18,Female,Whiteton,26.08,High
+CUST00091,Nicole Garcia,22,Male,Deleontown,96.54,Low
+CUST00092,Nancy Carroll,26,Male,Nunezstad,88.26,Low
+CUST00093,Elizabeth Cook,65,Female,Port Angelaton,34.92,High
+CUST00094,Amanda Perez,41,Female,Marthafort,89.71,Low
+CUST00095,Thomas Smith,41,Female,Johnborough,77.99,Low
+CUST00096,Kenneth Brown,25,Female,Davisfort,8.41,High
+CUST00097,Meredith Erickson,37,Female,Lake Jenny,89.86,Low
+CUST00098,Robin Lewis,42,Male,Perezview,0.92,High
+CUST00099,Christian Townsend,35,Female,Karlamouth,97.37,Low
+CUST00100,Karen Lee,19,Female,East Logan,30.54,High
+CUST00101,James Wiggins,58,Female,Port Andrew,44.84,Medium
+CUST00102,Robin Campbell,50,Female,Aliciamouth,71.22,Low
+CUST00103,Marissa Moreno,37,Female,Deborahtown,32.54,High
+CUST00104,Michael Davis,24,Male,West Thomas,64.96,Medium
+CUST00105,Blake Gibbs,50,Female,Pacemouth,65.76,Medium
+CUST00106,Brenda Fuller,68,Female,South Emily,9.37,High
+CUST00107,Crystal Leonard,63,Female,Normanton,26.52,High
+CUST00108,Wendy Tate,62,Male,East Teresaberg,97.3,Low
+CUST00109,Kelly Cruz,44,Male,New Justintown,89.2,Low
+CUST00110,Brian Rose,47,Male,Shermanchester,79.48,Low
+CUST00111,Mark Cox,50,Male,Johnsonhaven,57.69,Medium
+CUST00112,Nancy West,65,Male,Lake Davidberg,23.02,High
+CUST00113,Derek Macias,66,Female,Evansside,57.2,Medium
+CUST00114,Christopher Hart,45,Female,East Jessica,17.71,High
+CUST00115,Amber Walker,23,Male,Carlsonstad,95.39,Low
+CUST00116,Blake Levy,54,Female,North Joshua,74.77,Low
+CUST00117,David Haynes,63,Male,Christopherton,33.08,High
+CUST00118,Tammy Luna,50,Female,Lake Ronald,57.23,Medium
+CUST00119,Matthew Wade,38,Female,Arnoldville,29.44,High
+CUST00120,Kevin Evans,20,Female,South Michelle,85.11,Low
+CUST00121,Duane Hill,59,Male,Lake Jerrymouth,37.27,High
+CUST00122,Eddie Poole,20,Female,East Mary,84.42,Low
+CUST00123,Ronald Brown,67,Female,Lisafort,7.04,High
+CUST00124,Stephanie Long,40,Female,South Larry,67.11,Medium
+CUST00125,Brian King,59,Female,Port Hannah,25.42,High
+CUST00126,Ann Chavez,57,Male,West Georgebury,32.26,High
+CUST00127,Virginia Richardson,65,Male,South Tammy,13.66,High
+CUST00128,Sheila Lawrence,43,Male,Port James,29.36,High
+CUST00129,Stephanie Barton,41,Male,Ballardborough,25.62,High
+CUST00130,Stefanie Donaldson,24,Male,Reginaldville,8.16,High
+CUST00131,Cody Edwards,37,Male,Wadehaven,62.79,Medium
+CUST00132,Doris Lynch,63,Female,South Christopherhaven,7.09,High
+CUST00133,Hannah Hill,68,Male,Port Joshua,5.08,High
+CUST00134,Haley Parker,51,Female,Glennside,2.76,High
+CUST00135,Tyler Thompson,39,Male,South Karenmouth,43.85,Medium
+CUST00136,Paul Liu,39,Female,New Sarabury,46.56,Medium
+CUST00137,Julie Anthony,66,Female,Danielville,86.04,Low
+CUST00138,Nicholas Kane,32,Female,New Terry,3.88,High
+CUST00139,Miguel Garcia,54,Male,South Matthew,53.71,Medium
+CUST00140,Jerry Harris,61,Female,Mirandatown,82.79,Low
+CUST00141,David Mendoza,21,Female,South Philipview,62.29,Medium
+CUST00142,Denise Bell,69,Female,Sandramouth,5.17,High
+CUST00143,Nathan Sanchez,57,Female,New Adamview,54.06,Medium
+CUST00144,Alexander Lewis,67,Female,South Michelleport,13.27,High
+CUST00145,Sue Marshall,36,Male,New Nancy,71.46,Low
+CUST00146,Alexandra Myers,36,Female,North Glennbury,39.88,High
+CUST00147,Victoria Wilson,43,Male,South Emilyhaven,74.4,Low
+CUST00148,Ashley Barton,40,Male,South Ronald,18.43,High
+CUST00149,Matthew Haynes,18,Female,Cherryberg,69.6,Medium
+CUST00150,Natalie Wells,64,Female,West Gregory,91.52,Low
+CUST00151,Diana Garcia,65,Male,Lake Brittneyfurt,23.98,High
+CUST00152,Tyler Shaffer,18,Female,Kristiton,66.02,Medium
+CUST00153,Melinda Zuniga,22,Female,South Deannaville,51.67,Medium
+CUST00154,Taylor Oliver,20,Female,Kempville,73.0,Low
+CUST00155,Melissa Lewis,68,Male,Brownmouth,56.6,Medium
+CUST00156,Kenneth Hunt,46,Female,New Peter,12.02,High
+CUST00157,Ronald Preston,64,Male,North Rebecca,9.18,High
+CUST00158,Andrew Beltran,69,Male,Andrewtown,31.14,High
+CUST00159,Anthony Branch,43,Female,North Anna,47.42,Medium
+CUST00160,Daniel Jackson,56,Female,New Elizabeth,49.16,Medium
+CUST00161,Danielle Garza,47,Male,Laratown,17.32,High
+CUST00162,Terry Lawson,27,Female,Ryanchester,39.85,High
+CUST00163,Melinda Brown,51,Female,Parkertown,63.51,Medium
+CUST00164,Thomas Howard,36,Female,Blairport,37.46,High
+CUST00165,Laura Olson,22,Male,Lake Katie,50.1,Medium
+CUST00166,Kevin Smith,41,Female,South Benjamin,16.29,High
+CUST00167,Amanda Choi,66,Female,Port Franklin,64.24,Medium
+CUST00168,Steven Leonard,44,Female,Carolfurt,58.58,Medium
+CUST00169,Donna Chan,67,Male,Timothyside,57.55,Medium
+CUST00170,Joe Hernandez,50,Male,New Charles,64.33,Medium
+CUST00171,Richard Donovan,54,Female,Port Codystad,54.56,Medium
+CUST00172,Rebecca Duncan,50,Female,New Veronica,38.61,High
+CUST00173,Joseph Rodriguez,61,Male,Santiagoborough,90.54,Low
+CUST00174,Lori Hernandez,48,Female,Katelynton,6.94,High
+CUST00175,Neil Jackson,68,Female,East Brian,1.82,High
+CUST00176,Daniel Griffin,34,Female,Downstown,68.3,Medium
+CUST00177,Michael Williams,43,Female,North Conniechester,31.9,High
+CUST00178,Julie Cole,51,Male,Markside,2.33,High
+CUST00179,Eric Baker,21,Female,Greenchester,28.19,High
+CUST00180,Randall Howard,62,Male,North Annaville,69.67,Medium
+CUST00181,Mr. Albert Brown,53,Male,Port Melissa,87.75,Low
+CUST00182,Tiffany Jackson,53,Female,Port Omarville,80.35,Low
+CUST00183,Paul Rollins,41,Female,Lisafurt,42.35,Medium
+CUST00184,Alicia Lee,52,Female,Avilaburgh,57.59,Medium
+CUST00185,Thomas Ward,66,Male,Kimberlyview,12.77,High
+CUST00186,Kelly Miller,40,Female,New Robertbury,58.05,Medium
+CUST00187,Jennifer Thomas,29,Male,Camerontown,56.19,Medium
+CUST00188,Jaime Coffey,40,Male,Matthewfurt,67.98,Medium
+CUST00189,Philip Turner,47,Male,East Charles,23.82,High
+CUST00190,Margaret Suarez,37,Female,Michaelburgh,53.43,Medium
+CUST00191,Paul Hill,30,Male,North Alanburgh,38.96,High
+CUST00192,Ricky Melendez,53,Female,Frenchmouth,10.0,High
+CUST00193,Michelle Jennings,36,Female,Toddfurt,95.85,Low
+CUST00194,Sandra Bullock,45,Female,New Juan,35.49,High
+CUST00195,Linda Fry,69,Male,Lake Ashley,67.68,Medium
+CUST00196,Michele Hardy,33,Male,Franklinmouth,49.3,Medium
+CUST00197,Kathryn Humphrey,29,Male,Lindabury,9.17,High
+CUST00198,Charlotte Ramirez,38,Female,Megantown,55.37,Medium
+CUST00199,Zachary Clements,33,Male,Lake Sallyshire,94.62,Low
+CUST00200,Andrea Yu,59,Female,Tamaraville,11.35,High
+CUST00201,Crystal Peters,48,Female,West Alexander,5.76,High
+CUST00202,Xavier Martin,40,Male,Port Stanley,44.15,Medium
+CUST00203,Joseph Robinson,35,Male,New Melanie,35.09,High
+CUST00204,Priscilla Vazquez,27,Female,North Phillip,14.3,High
+CUST00205,Michael Wallace,55,Male,Davidchester,61.82,Medium
+CUST00206,Tabitha Johnson,57,Female,New Katrinaberg,42.61,Medium
+CUST00207,Elizabeth Jennings,44,Female,East Wendybury,39.67,High
+CUST00208,Natasha Smith,46,Male,Elliottshire,14.66,High
+CUST00209,Nicholas Bishop,25,Female,West Cynthia,23.32,High
+CUST00210,Joseph Griffin,39,Female,Marshallberg,86.31,Low
+CUST00211,Valerie Scott,24,Male,New Lindastad,23.67,High
+CUST00212,Connor Mack,53,Female,South Joshua,59.19,Medium
+CUST00213,Steven Baker,36,Male,East Michellefurt,70.82,Low
+CUST00214,Taylor Mora,56,Male,Cobbport,37.8,High
+CUST00215,Michael Mathews,36,Male,Samuelstad,24.87,High
+CUST00216,Adrian Colon,62,Male,New Michaelstad,43.45,Medium
+CUST00217,Jared Warren,37,Female,Kennethmouth,40.52,Medium
+CUST00218,Connor Franklin,58,Male,West Stacy,76.72,Low
+CUST00219,Kenneth Walker,30,Female,Andersonview,74.6,Low
+CUST00220,Bill Cordova,66,Male,North Benjamin,96.22,Low
+CUST00221,Katherine Turner,55,Male,West Matthew,86.86,Low
+CUST00222,Michael Brennan,61,Male,Lake Michael,96.32,Low
+CUST00223,Michael Hernandez,64,Male,Dunlapbury,96.99,Low
+CUST00224,Juan Brooks,38,Male,Peterchester,4.34,High
+CUST00225,Melissa Wilson,53,Male,Elizabethberg,91.91,Low
+CUST00226,Sarah Vasquez,35,Male,South Nancy,69.54,Medium
+CUST00227,John Carson,31,Male,Brownton,62.94,Medium
+CUST00228,Brandon Cameron,20,Female,Hooverborough,45.45,Medium
+CUST00229,Ricky Jensen,28,Female,Kaitlyntown,73.71,Low
+CUST00230,Melinda Williams,33,Female,Lake Juan,95.87,Low
+CUST00231,Heather Chang,41,Female,Ballshire,39.45,High
+CUST00232,Brett Simmons,45,Female,West Wandamouth,33.57,High
+CUST00233,Danielle Adams,67,Female,North Davidton,46.37,Medium
+CUST00234,Angel Riddle,58,Female,Yatesbury,7.77,High
+CUST00235,Mary Perez,34,Male,Turnerview,98.62,Low
+CUST00236,Ann Marquez,37,Male,West Felicia,30.95,High
+CUST00237,Theresa Watson,46,Male,East Brookechester,68.47,Medium
+CUST00238,John Myers,23,Female,Brianmouth,91.09,Low
+CUST00239,Curtis Kidd,22,Male,West Bradley,41.66,Medium
+CUST00240,Melinda Nguyen,27,Female,Joshuaton,91.92,Low
+CUST00241,James Mason,62,Male,Andrewchester,87.67,Low
+CUST00242,Natalie Rodriguez,50,Female,Garciamouth,2.64,High
+CUST00243,Jonathan Mercado,49,Male,Allenchester,81.06,Low
+CUST00244,Brittany Norton,38,Female,South Joseberg,15.04,High
+CUST00245,Bruce Lynch,39,Male,South Paul,38.09,High
+CUST00246,Monica Patterson,30,Male,Burnettmouth,84.21,Low
+CUST00247,William Coleman,52,Male,Jeremyside,46.87,Medium
+CUST00248,Edward Dixon,65,Male,Powellhaven,27.34,High
+CUST00249,Peter Stafford,34,Male,Ramosberg,86.47,Low
+CUST00250,Gregory Hughes,55,Male,Lake Kennethstad,99.97,Low
+CUST00251,Thomas Williams,54,Male,Huntermouth,55.54,Medium
+CUST00252,Kristin Oliver,27,Male,Port Kennethville,94.48,Low
+CUST00253,Nancy Lopez,31,Male,Port Juanville,24.73,High
+CUST00254,Brittany Arnold,68,Male,Brandonville,12.92,High
+CUST00255,Tracy Mitchell,18,Male,West Sharon,60.62,Medium
+CUST00256,Travis Walton,51,Female,New Michelle,75.7,Low
+CUST00257,Jennifer Miller,56,Female,West Bethany,26.87,High
+CUST00258,Amanda Collins,20,Male,Weaverchester,49.82,Medium
+CUST00259,Andrew Simmons,18,Female,Lisaport,30.78,High
+CUST00260,Michelle Barnes,47,Female,Cisnerostown,96.8,Low
+CUST00261,Ethan Martinez,34,Female,Port Anthony,79.18,Low
+CUST00262,Daniel Mitchell,40,Male,North David,48.0,Medium
+CUST00263,Benjamin Klein,31,Female,East David,78.47,Low
+CUST00264,Patrick Barrera,56,Female,West Marcusbury,80.5,Low
+CUST00265,Timothy Liu,51,Female,Lake Natalie,61.73,Medium
+CUST00266,Ronald Miller DDS,35,Female,Johnhaven,60.81,Medium
+CUST00267,Morgan Benton,68,Male,Lake Ericfurt,55.48,Medium
+CUST00268,Destiny Fritz,55,Male,Cummingsberg,72.64,Low
+CUST00269,Keith Smith,47,Male,Joshuafurt,78.37,Low
+CUST00270,Frank Ayers,34,Male,Gonzalezburgh,52.36,Medium
+CUST00271,Michael Torres,27,Female,Listad,79.65,Low
+CUST00272,Carol Martin,34,Female,East Mario,84.21,Low
+CUST00273,Robert Howard,22,Female,Lake Christianborough,6.62,High
+CUST00274,Karen Watkins,19,Male,Port Lisatown,62.08,Medium
+CUST00275,Charles Barker,60,Female,Lindabury,20.91,High
+CUST00276,Erin Nelson,64,Male,Brownchester,34.16,High
+CUST00277,Jessica Hodge,33,Male,North Jamesstad,46.01,Medium
+CUST00278,Drew Thomas,33,Female,Rogersmouth,40.03,Medium
+CUST00279,Cynthia Martin,21,Female,Jonesport,18.01,High
+CUST00280,Sarah Anderson,49,Male,Mcintyreland,41.17,Medium
+CUST00281,Victoria Hall,49,Female,Matthewmouth,51.52,Medium
+CUST00282,Denise Powell,68,Male,East Michelle,60.19,Medium
+CUST00283,Karla Smith,35,Female,Lake Vanessa,82.18,Low
+CUST00284,Jasmin Dorsey,39,Male,South Juliechester,34.76,High
+CUST00285,Mary Chavez,22,Male,Lake Juan,54.87,Medium
+CUST00286,Kylie Hinton,63,Female,East Kylefurt,35.6,High
+CUST00287,Sharon Copeland,43,Male,South Bethton,12.87,High
+CUST00288,Lindsey Scott,43,Male,Garrettshire,32.16,High
+CUST00289,Thomas Phillips,39,Male,New Jasmin,48.11,Medium
+CUST00290,Whitney Butler,60,Male,Jessicatown,51.17,Medium
+CUST00291,Terri Morton,34,Female,South Caroline,37.73,High
+CUST00292,Frank Gill,25,Male,Edwinview,86.83,Low
+CUST00293,Stephanie Salazar,69,Male,Lake Juanchester,59.73,Medium
+CUST00294,Isaac Hart,39,Female,Edwardhaven,53.66,Medium
+CUST00295,Heather Bradley,40,Female,Kochtown,61.83,Medium
+CUST00296,Jason Bradley,62,Female,East Danielburgh,46.25,Medium
+CUST00297,Zachary Olson,68,Male,Rhodesfurt,3.67,High
+CUST00298,Pam Boyd,40,Female,Bridgestown,68.72,Medium
+CUST00299,Sara Perry,62,Female,New Nathanhaven,74.96,Low
+CUST00300,Stephen Mitchell,52,Male,Lake Raymond,44.74,Medium
+CUST00301,Brandy Avila,42,Male,Ericton,24.25,High
+CUST00302,Veronica Kennedy,27,Male,Kellyborough,37.73,High
+CUST00303,Brittany Mccann,56,Female,Rickburgh,32.21,High
+CUST00304,Omar Davis,61,Male,West Linda,32.75,High
+CUST00305,Leslie West,37,Male,Port Meganmouth,89.05,Low
+CUST00306,Phillip Price,20,Male,Donaldchester,67.91,Medium
+CUST00307,Jose Fisher,64,Female,New Jon,49.84,Medium
+CUST00308,Crystal Case,51,Male,North Krystal,53.71,Medium
+CUST00309,Brittney Owens,66,Female,Lake Jenniferland,74.54,Low
+CUST00310,Colin Rodriguez,58,Male,Whitechester,12.76,High
+CUST00311,John Kim,43,Female,Stevenland,36.31,High
+CUST00312,Jeffrey Salinas,62,Female,Jenniferbury,57.08,Medium
+CUST00313,Angela Lewis,50,Male,Port Crystal,60.58,Medium
+CUST00314,Kimberly Lee,23,Female,Port Scotthaven,10.18,High
+CUST00315,Kimberly Gregory,21,Female,South Michaelastad,24.6,High
+CUST00316,Daniel Bowen,47,Male,Velazquezside,18.66,High
+CUST00317,Jack Rojas,26,Male,Shannonchester,5.57,High
+CUST00318,Dawn Simpson,48,Female,Marktown,5.16,High
+CUST00319,Kelly Thomas,41,Male,North Lori,69.7,Medium
+CUST00320,Christina Harrison,37,Female,South Ryan,89.66,Low
+CUST00321,Melissa Webb,32,Female,New Helenstad,91.74,Low
+CUST00322,Evan Coleman,47,Female,Leebury,97.51,Low
+CUST00323,Daniel Bray MD,19,Male,Ashleyborough,72.29,Low
+CUST00324,Alexander Park,43,Male,Williamton,53.5,Medium
+CUST00325,Kerri Escobar,22,Female,Port Ann,83.86,Low
+CUST00326,Amy Thompson,21,Male,Aaronburgh,96.8,Low
+CUST00327,Ashley Martinez,37,Male,Rubenchester,19.95,High
+CUST00328,Sierra Kemp,18,Female,Jessicaville,52.98,Medium
+CUST00329,Steven Proctor,55,Male,Porterton,76.78,Low
+CUST00330,Rachel Green MD,53,Male,New Joannbury,50.61,Medium
+CUST00331,Danielle Orr,50,Female,East Jesusshire,53.26,Medium
+CUST00332,Vincent Smith,27,Male,New Jessica,33.66,High
+CUST00333,Joshua Brady,61,Female,Lake Nicolebury,6.34,High
+CUST00334,Thomas Williams,19,Female,New Shanetown,32.24,High
+CUST00335,Dan Bowman,54,Male,South Marthaborough,25.46,High
+CUST00336,Susan Henry,28,Male,Smithmouth,76.02,Low
+CUST00337,Christopher Phillips MD,52,Female,East Brittany,47.16,Medium
+CUST00338,Rachel Andrews,22,Female,South Kayla,10.67,High
+CUST00339,Nicole Murray,67,Female,Robinsonshire,74.6,Low
+CUST00340,Janice Cook,28,Male,Holdenberg,93.29,Low
+CUST00341,Megan Mahoney,52,Male,Lake Jacqueline,20.5,High
+CUST00342,Karen Andrews,39,Female,East William,92.64,Low
+CUST00343,Glenn Walsh,25,Male,Carrollborough,84.18,Low
+CUST00344,Alexa Brown,31,Female,North Lindsay,79.53,Low
+CUST00345,Mr. Tyler Nguyen,38,Male,Hillfort,16.37,High
+CUST00346,Danielle Acosta,31,Female,New Mark,81.46,Low
+CUST00347,Ronald Franklin,42,Male,Thompsonland,90.79,Low
+CUST00348,Ryan Chapman,35,Female,New Rodneymouth,58.83,Medium
+CUST00349,Miguel Lloyd,57,Female,East Krystalfurt,45.19,Medium
+CUST00350,April Smith,55,Male,South Justinhaven,89.97,Low
+CUST00351,Brianna Kelly,32,Male,Williamland,74.76,Low
+CUST00352,Seth Jones,50,Male,West Joshualand,23.22,High
+CUST00353,Alyssa Carrillo,31,Male,Stronghaven,38.39,High
+CUST00354,Taylor Garcia,68,Male,Lake Katherinefort,90.65,Low
+CUST00355,Jamie Cook,23,Male,Guzmanmouth,11.69,High
+CUST00356,Helen Mendoza,25,Female,New Chris,62.77,Medium
+CUST00357,Timothy Kent,32,Male,Langmouth,13.93,High
+CUST00358,Jonathan Parker,69,Female,East William,62.01,Medium
+CUST00359,Shelley Hess,53,Male,Montgomeryborough,89.39,Low
+CUST00360,Heather Jones,50,Male,East Stephaniestad,15.17,High
+CUST00361,Darrell Robinson,50,Female,Port Eriktown,24.85,High
+CUST00362,Manuel Ballard,19,Female,Taylorberg,20.45,High
+CUST00363,Tammy Arnold,27,Male,Port Deborah,49.4,Medium
+CUST00364,Francisco Robbins,30,Male,Riveraland,10.29,High
+CUST00365,Kristin Gonzales,62,Female,Lake Devin,37.88,High
+CUST00366,Elizabeth Malone,32,Male,West Angelatown,60.4,Medium
+CUST00367,Heidi White,46,Male,South Shannon,53.99,Medium
+CUST00368,Shawn Bowen,62,Female,Port Jennifer,40.9,Medium
+CUST00369,Teresa Murray,68,Male,Nathanville,1.22,High
+CUST00370,Shawn Boone,43,Male,New Michaelborough,56.55,Medium
+CUST00371,Angela Keller,37,Male,Lake Juliefurt,59.9,Medium
+CUST00372,John Davidson Jr.,57,Female,North Maryton,95.91,Low
+CUST00373,Sheryl Pham,40,Male,Lake Christopher,22.74,High
+CUST00374,Michael Barrett Jr.,60,Female,Cassandrachester,28.79,High
+CUST00375,Joshua Torres,57,Female,Lake Jason,91.19,Low
+CUST00376,Angela Nixon,50,Male,East Veronica,10.08,High
+CUST00377,Christina Wilson,60,Female,South Clarencestad,72.61,Low
+CUST00378,Victor Odom,65,Female,East Shelleyside,10.22,High
+CUST00379,Shawna Wilkerson,54,Female,South Aimee,79.01,Low
+CUST00380,Laurie Edwards,66,Female,Hernandezchester,65.14,Medium
+CUST00381,Rebecca Garcia,26,Female,Cruzmouth,37.44,High
+CUST00382,Stephanie Ramirez,31,Female,Lake Michelle,7.73,High
+CUST00383,Sara Pineda,28,Male,West Taylormouth,84.04,Low
+CUST00384,Shelby Green,54,Male,East Matthew,12.28,High
+CUST00385,Yolanda Reyes,53,Female,Chaseburgh,16.55,High
+CUST00386,Jacob Carlson,18,Male,New Jacquelinehaven,83.75,Low
+CUST00387,Charles Wright,68,Female,New Theresa,31.14,High
+CUST00388,Lisa Anderson,64,Male,Lopezbury,60.79,Medium
+CUST00389,Rebecca Jones,27,Female,Juanshire,74.42,Low
+CUST00390,Angela Johnson,43,Male,New Francisco,78.78,Low
+CUST00391,Nathan Gilbert,69,Male,Lake Rhondamouth,11.43,High
+CUST00392,Seth Hill,55,Female,North Troyshire,86.35,Low
+CUST00393,Courtney Wells,44,Female,Ellisport,46.57,Medium
+CUST00394,Amy Lowe,60,Male,South Kyle,91.85,Low
+CUST00395,Jimmy Fischer,68,Female,Smithmouth,45.24,Medium
+CUST00396,Laura Thomas,24,Female,Lake Tinaville,17.64,High
+CUST00397,Angel Acevedo,41,Male,South Jeffrey,41.89,Medium
+CUST00398,Heather Graves,60,Female,New Marissaborough,36.24,High
+CUST00399,John Lewis,67,Male,Knoxville,22.01,High
+CUST00400,Maria Clarke,34,Female,New Maryland,51.52,Medium
+CUST00401,Lisa Gutierrez,37,Female,Aaronside,45.9,Medium
+CUST00402,Mary Carrillo,57,Male,Lake Derek,86.06,Low
+CUST00403,Elizabeth Lewis,49,Male,Joyceburgh,29.96,High
+CUST00404,Dana Wilkinson,68,Male,Marychester,39.73,High
+CUST00405,Pamela Marshall DDS,49,Female,Patrickside,79.98,Low
+CUST00406,Mrs. Christine Bowen MD,62,Male,South Suzanne,19.07,High
+CUST00407,Jennifer Williams,57,Male,Tommyton,47.21,Medium
+CUST00408,Vickie Mcconnell,31,Male,Lake Margaretview,6.57,High
+CUST00409,Kayla Miller,19,Female,Craneview,45.33,Medium
+CUST00410,Nancy Smith,67,Female,Christopherfurt,44.08,Medium
+CUST00411,Walter Jordan,21,Male,Johnsonchester,55.96,Medium
+CUST00412,Denise York,56,Male,Hallberg,33.44,High
+CUST00413,Cody Willis,27,Male,South Norma,37.33,High
+CUST00414,Jordan Short,50,Male,New Daniel,64.4,Medium
+CUST00415,Dr. Matthew Cunningham,49,Female,Gillton,97.89,Low
+CUST00416,Zachary Harrington,25,Male,Stanleytown,86.7,Low
+CUST00417,Mark Hughes,20,Female,New Logan,55.17,Medium
+CUST00418,Karen Reed,25,Female,Sanderston,19.61,High
+CUST00419,James Robbins,54,Male,New Laura,33.93,High
+CUST00420,Jenna Sanchez,45,Male,Meganberg,88.75,Low
+CUST00421,Bradley Christian,52,Female,Lake Dylantown,72.08,Low
+CUST00422,Jamie Murphy,49,Female,East Micheleside,98.87,Low
+CUST00423,Mary Moreno,33,Female,East Amy,80.69,Low
+CUST00424,William Smith,38,Female,Joycefurt,94.44,Low
+CUST00425,Christopher Watson,65,Female,Johnsonmouth,29.31,High
+CUST00426,David Olsen,24,Male,Stanleybury,1.3,High
+CUST00427,Teresa Gutierrez,36,Female,Port Debra,20.79,High
+CUST00428,Mrs. Tammy Spencer DVM,53,Male,West Brianborough,18.14,High
+CUST00429,Aimee Kelly,19,Male,Michaelberg,42.14,Medium
+CUST00430,John Newman,37,Male,South Stacey,81.74,Low
+CUST00431,Jennifer Brooks,19,Male,Fletchershire,25.94,High
+CUST00432,Debra Rodriguez,29,Female,Markmouth,59.03,Medium
+CUST00433,Valerie Turner,55,Female,Port Trevor,62.41,Medium
+CUST00434,Jeanne Wolfe,51,Male,Lake Josestad,55.2,Medium
+CUST00435,Mrs. Dana Martinez,69,Female,Hallmouth,29.45,High
+CUST00436,Nicholas Briggs,41,Male,East Jonathanburgh,76.36,Low
+CUST00437,Anthony Burton,63,Male,Staffordmouth,86.85,Low
+CUST00438,Jesus Garcia,34,Female,Rosefort,79.99,Low
+CUST00439,Nicholas Gamble,31,Male,Cindyberg,2.25,High
+CUST00440,Laura Anderson,62,Male,Port Davidland,54.16,Medium
+CUST00441,Gary Soto,39,Male,West Zacharyfurt,25.79,High
+CUST00442,Sierra Burnett,43,Female,South Maria,42.17,Medium
+CUST00443,Samuel Hoffman,51,Male,North Eric,90.06,Low
+CUST00444,Christopher Webster,23,Female,East Victoria,68.32,Medium
+CUST00445,Kathryn Brown DDS,59,Female,Port Crystalview,52.97,Medium
+CUST00446,Trevor Riley,51,Male,Kennethstad,49.81,Medium
+CUST00447,Devin Zimmerman,55,Female,East Michellefort,40.52,Medium
+CUST00448,Samantha Castillo,59,Female,North Williamshire,72.02,Low
+CUST00449,Jeffrey Gardner,48,Female,New Joseph,13.69,High
+CUST00450,Michael Adkins,51,Female,Lake Christy,73.22,Low
+CUST00451,Mrs. Jessica Williams MD,24,Female,West Shawn,63.31,Medium
+CUST00452,Jamie Rodriguez,43,Male,North Kennethburgh,91.44,Low
+CUST00453,Katherine Johnson,63,Female,Ryanchester,38.31,High
+CUST00454,William Bray,60,Male,Lake Lisa,35.39,High
+CUST00455,Maria Lynch,53,Male,Mcintyreview,8.28,High
+CUST00456,Andrea Rodriguez,38,Male,Port Jaclynbury,24.53,High
+CUST00457,Samantha Tucker,53,Male,Terryfurt,28.87,High
+CUST00458,Melissa Johnson,57,Male,Michaelmouth,72.15,Low
+CUST00459,Derek Taylor,64,Female,Courtneyton,94.93,Low
+CUST00460,Christine Taylor,22,Female,Nealhaven,93.68,Low
+CUST00461,Jonathan Clark,53,Male,Lake Chris,21.49,High
+CUST00462,James Mendez,52,Female,North Tricia,26.23,High
+CUST00463,Sara Hill MD,62,Male,Davidshire,5.14,High
+CUST00464,Katie Carter,43,Female,Jonesville,33.42,High
+CUST00465,Brendan Weber,26,Female,Stephanieton,10.66,High
+CUST00466,Anthony Gonzalez,42,Male,Wernershire,72.82,Low
+CUST00467,Karen Ramirez,59,Male,Lucaston,68.84,Medium
+CUST00468,Henry Taylor,20,Female,Dawnfurt,24.64,High
+CUST00469,Justin Brown,61,Male,East Christina,79.94,Low
+CUST00470,David Stephens,51,Female,Lake Stephen,27.21,High
+CUST00471,Edward Hill,61,Male,Loriside,36.1,High
+CUST00472,John Johnson,34,Female,Johnberg,91.73,Low
+CUST00473,Sara Drake,66,Male,Davisville,69.06,Medium
+CUST00474,David Goodwin,33,Female,Michaelmouth,8.67,High
+CUST00475,John Simpson,48,Male,Jeromestad,75.84,Low
+CUST00476,Cole Collins,54,Female,Morganstad,75.9,Low
+CUST00477,Benjamin Herrera,25,Male,Patriciaport,63.72,Medium
+CUST00478,Lindsay Harris,29,Male,West Jessicaton,90.34,Low
+CUST00479,Kristin Kelley,58,Male,North Josephbury,69.32,Medium
+CUST00480,Christina Charles,49,Female,Gregoryhaven,66.99,Medium
+CUST00481,Mary Ray,34,Male,West Thomas,58.83,Medium
+CUST00482,Katrina Smith,39,Female,West John,55.58,Medium
+CUST00483,Teresa Rodgers,32,Male,Susanberg,31.29,High
+CUST00484,Matthew Allen,68,Female,Benjaminville,73.1,Low
+CUST00485,James Williams,40,Male,Heatherview,11.53,High
+CUST00486,Jonathan Santiago,47,Female,Howellhaven,47.42,Medium
+CUST00487,Kenneth Williams,35,Male,North Randyland,84.45,Low
+CUST00488,Ronald Davis,34,Female,Raychester,82.89,Low
+CUST00489,Nicholas Evans DVM,52,Female,Stoneville,59.63,Medium
+CUST00490,Devin Kelly,51,Male,Lake Shane,12.06,High
+CUST00491,Anthony Schmidt,57,Female,East Annetown,69.63,Medium
+CUST00492,Larry Cline,61,Male,North Lisa,72.48,Low
+CUST00493,James Grant,66,Female,Katherinemouth,31.53,High
+CUST00494,Jasmine Brown,42,Male,Beckerfurt,79.07,Low
+CUST00495,Daniel Mueller,33,Male,Lake Charles,62.59,Medium
+CUST00496,Christina Smith,19,Male,South Shawna,61.59,Medium
+CUST00497,Brian Wilcox,51,Female,Kathleenshire,46.19,Medium
+CUST00498,Angela Robbins,30,Male,Hernandezville,0.02,High
+CUST00499,Wendy Miller,49,Male,Johnsonland,38.4,High
+CUST00500,Rodney Miller,63,Female,Port Christopher,7.0,High
+CUST00501,Jennifer Hansen,66,Male,Bradleyview,5.27,High
+CUST00502,Cynthia Miller,61,Male,Tonychester,3.76,High
+CUST00503,Jeffrey Johnson,61,Male,Schwartzbury,58.08,Medium
+CUST00504,Lori Willis,47,Male,Angelamouth,39.83,High
+CUST00505,Scott Rivera,37,Male,North Antoniohaven,33.64,High
+CUST00506,Christopher Campbell,66,Male,South Michaelberg,73.23,Low
+CUST00507,Thomas Richards,47,Female,New Carlville,46.73,Medium
+CUST00508,Ashley Morrow,54,Male,Dannyville,29.63,High
+CUST00509,Adrienne Ramirez,63,Male,Lake Karen,27.73,High
+CUST00510,Tiffany Hernandez,66,Male,New Ericberg,42.78,Medium
+CUST00511,Colin Choi DVM,29,Male,West Erin,67.96,Medium
+CUST00512,Jessica Burton,54,Male,West Dianeland,95.0,Low
+CUST00513,Anthony Boyd,56,Female,West Lisa,58.86,Medium
+CUST00514,James Freeman MD,41,Male,Theresafurt,88.42,Low
+CUST00515,April Smith,51,Male,South Robertview,90.37,Low
+CUST00516,Randy Nelson,21,Male,Andrewborough,74.34,Low
+CUST00517,Alan Whitney,46,Male,Danielmouth,40.16,Medium
+CUST00518,Monique Martinez,68,Male,Angelberg,23.06,High
+CUST00519,Jennifer Gray,60,Female,Brianhaven,12.03,High
+CUST00520,Julie James,58,Male,Morganfort,38.41,High
+CUST00521,Karen Flores,23,Male,East Josephborough,95.73,Low
+CUST00522,Nicole Chandler,64,Male,New Meganmouth,5.78,High
+CUST00523,Randy Olson,52,Female,Martinezfort,88.38,Low
+CUST00524,Amanda Black,59,Male,West Benjaminstad,99.49,Low
+CUST00525,Alexander Peterson,34,Female,North Amanda,75.82,Low
+CUST00526,Laura Alvarado,52,Female,Port Jonhaven,89.74,Low
+CUST00527,Brandon Thomas,64,Male,New Evelynville,62.29,Medium
+CUST00528,Brian Johnson,31,Male,South Joanna,59.29,Medium
+CUST00529,Donna Castillo,58,Female,North Patrickshire,9.15,High
+CUST00530,Barry Bautista,45,Male,Paulaburgh,26.56,High
+CUST00531,Robert Acosta,42,Female,Williamstown,88.87,Low
+CUST00532,Richard Wagner,26,Male,Lake Kristifort,86.21,Low
+CUST00533,Sarah Patterson,22,Male,Jessicaton,65.52,Medium
+CUST00534,Wanda Aguilar,41,Female,Kingbury,8.7,High
+CUST00535,Mary Jordan,25,Male,Wendyview,37.27,High
+CUST00536,Brian Reynolds,43,Female,West Kennethside,72.34,Low
+CUST00537,Sean Kane,65,Male,Port Victor,8.1,High
+CUST00538,Eric Watson,30,Male,New Heathertown,89.45,Low
+CUST00539,Andrew Anderson,62,Female,New Annabury,6.15,High
+CUST00540,Beth Gonzalez,68,Female,Jensenburgh,51.61,Medium
+CUST00541,Eric Morales,57,Female,North Elizabeth,57.13,Medium
+CUST00542,Tiffany Caldwell,30,Male,New Madisonfurt,54.38,Medium
+CUST00543,Luis Ritter,41,Male,Levineport,73.39,Low
+CUST00544,Peter Quinn,45,Male,Matthewsborough,86.82,Low
+CUST00545,David Graves,65,Male,North Michelleshire,15.73,High
+CUST00546,Todd Sanchez,62,Male,Lake Anne,33.4,High
+CUST00547,Christina Davis,53,Male,Curtisburgh,93.01,Low
+CUST00548,Robin Cummings,24,Male,Jensenland,69.9,Medium
+CUST00549,Terry Frye,68,Male,East Lindastad,88.09,Low
+CUST00550,Kimberly Hill,27,Female,East Nichole,82.58,Low
+CUST00551,Hayden Williams,47,Male,North Rachel,33.51,High
+CUST00552,Christopher Ramsey,53,Female,South Ashleyport,16.08,High
+CUST00553,Trevor Arnold,46,Female,Ramirezstad,83.21,Low
+CUST00554,Thomas Landry,49,Male,Richardshire,0.64,High
+CUST00555,Christina Watkins,66,Male,South Reginaport,61.69,Medium
+CUST00556,Kim Dixon,48,Female,West Michelleview,63.18,Medium
+CUST00557,Cheryl Pham,41,Male,Coxmouth,63.4,Medium
+CUST00558,Tricia Crawford,23,Male,West Kayla,77.98,Low
+CUST00559,Justin Levine Jr.,27,Male,New Jakeville,76.1,Low
+CUST00560,Robin Williams,45,Female,Barrside,96.3,Low
+CUST00561,James White,54,Male,Jonesfort,17.95,High
+CUST00562,Debra Hayes,37,Female,Christopherfurt,78.88,Low
+CUST00563,William Jones,21,Male,Feliciaberg,77.09,Low
+CUST00564,Ryan Calhoun,29,Female,Isabellaland,16.64,High
+CUST00565,Jacob Harper,18,Female,South Chelsea,70.86,Low
+CUST00566,David Butler,35,Female,Christopherborough,62.09,Medium
+CUST00567,Robert Clay,64,Male,Jacksonshire,99.01,Low
+CUST00568,Alexandra Turner,52,Female,South Jack,44.6,Medium
+CUST00569,Sarah Norton,24,Male,Lake Brad,75.83,Low
+CUST00570,Dr. Ashley Jackson,23,Male,Katieview,2.21,High
+CUST00571,Kimberly Arnold,68,Male,West Trevorshire,48.86,Medium
+CUST00572,Travis Nichols,43,Female,Brownhaven,68.33,Medium
+CUST00573,James Stone,46,Female,Lake Michaeltown,27.36,High
+CUST00574,Jamie Turner,30,Male,Taylorchester,42.62,Medium
+CUST00575,Heather Cox,46,Male,Gentryside,16.36,High
+CUST00576,Patrick Reyes,49,Female,Fordton,29.84,High
+CUST00577,Thomas Wall,37,Female,Whitneyside,77.28,Low
+CUST00578,David Robinson,20,Male,Lake Christineshire,13.13,High
+CUST00579,Megan Boyer,45,Male,Lake Leslieport,96.32,Low
+CUST00580,Paul Li Jr.,33,Male,Adrianland,94.36,Low
+CUST00581,Elizabeth Gomez,23,Male,Markville,63.85,Medium
+CUST00582,Christopher Jimenez,20,Male,New Pamela,27.42,High
+CUST00583,Leah Diaz,55,Male,Port Amberville,40.93,Medium
+CUST00584,Lisa Mcfarland,52,Female,Chenberg,74.58,Low
+CUST00585,Erik Lee,41,Female,East Wendyfort,86.81,Low
+CUST00586,Eddie Perez,61,Female,Michaelborough,56.28,Medium
+CUST00587,Kevin Garcia,63,Male,Port Tina,54.32,Medium
+CUST00588,Douglas Parker,25,Male,Douglasview,86.86,Low
+CUST00589,Natalie Dickson,67,Female,East Krystal,45.37,Medium
+CUST00590,Evan Campbell,46,Female,Castilloburgh,1.79,High
+CUST00591,Kayla Bridges,41,Female,Eatonville,29.42,High
+CUST00592,Natalie Harris,37,Female,Barnesshire,96.75,Low
+CUST00593,Emma Pugh,47,Female,Chandlerland,46.21,Medium
+CUST00594,Ashley Alvarez,61,Female,East Audreyberg,59.83,Medium
+CUST00595,Shannon Patterson,55,Female,Lake Amanda,43.03,Medium
+CUST00596,Phillip Donovan,39,Female,West Johnville,49.16,Medium
+CUST00597,Rachel Cruz,19,Female,Buckfurt,32.59,High
+CUST00598,Teresa Dickerson,30,Male,South Beverly,43.32,Medium
+CUST00599,Justin Hampton,35,Female,Schmidtshire,1.16,High
+CUST00600,Andrew Carey,63,Male,West Samanthaburgh,39.25,High
+CUST00601,Matthew Brady,49,Male,Port Alexander,60.0,Medium
+CUST00602,Nicole Larsen MD,50,Female,West Jonathan,69.5,Medium
+CUST00603,Ashley Morrison,25,Male,Harperview,77.99,Low
+CUST00604,John Morales,41,Male,Port Jillstad,48.05,Medium
+CUST00605,Gina Smith,63,Female,Michaelfurt,24.2,High
+CUST00606,Thomas Villarreal,39,Female,West Isaac,1.84,High
+CUST00607,Michael Smith,27,Female,Jacobsberg,70.25,Low
+CUST00608,Shawn Stephens,50,Female,North Georgefurt,0.98,High
+CUST00609,Jessica Walker,58,Male,Lisatown,53.42,Medium
+CUST00610,Kimberly Montoya,30,Female,East Luis,8.25,High
+CUST00611,Christina James,56,Female,Paulside,35.78,High
+CUST00612,Kimberly Garcia,43,Female,Scottton,97.75,Low
+CUST00613,Michael Rodriguez,32,Female,Nathanmouth,69.32,Medium
+CUST00614,Tyler Munoz,61,Male,North Alexander,4.12,High
+CUST00615,George Moore,20,Male,Hamiltonville,95.15,Low
+CUST00616,Rachel Davenport,23,Male,New Elizabeth,3.16,High
+CUST00617,Shannon Chandler,49,Male,Port Erikachester,5.2,High
+CUST00618,Damon Wolfe,25,Female,Christopherland,70.91,Low
+CUST00619,Donald Stanley,37,Female,Martinezside,71.41,Low
+CUST00620,Sara Black,24,Male,Russellport,61.23,Medium
+CUST00621,Blake Garcia,21,Female,Benjaminport,89.48,Low
+CUST00622,Lori Evans,43,Male,Brownchester,81.73,Low
+CUST00623,Linda Romero,58,Female,West Randyshire,64.36,Medium
+CUST00624,Mark Vaughan,28,Female,Garciastad,73.16,Low
+CUST00625,Abigail Valdez,40,Female,Andersonbury,6.04,High
+CUST00626,Christopher Davenport,62,Male,East Alishachester,15.95,High
+CUST00627,Melissa Johnson,63,Female,South Lindsay,21.92,High
+CUST00628,Joshua Reynolds,46,Male,Crystalberg,74.43,Low
+CUST00629,Thomas James,49,Male,East Josephstad,43.37,Medium
+CUST00630,Richard Baker,23,Female,New Gilbert,16.17,High
+CUST00631,Jessica Montgomery,54,Female,Robertborough,65.33,Medium
+CUST00632,Henry Moore,20,Female,Mclaughlinbury,54.25,Medium
+CUST00633,Brandon Kennedy,52,Male,East Edward,19.95,High
+CUST00634,Taylor Juarez,32,Male,New Melissaborough,7.22,High
+CUST00635,Terri Jackson,66,Female,Stephensberg,84.05,Low
+CUST00636,Reginald Meyer,41,Female,East Travisland,96.08,Low
+CUST00637,Kyle Miller,45,Female,North Erikmouth,62.88,Medium
+CUST00638,Lisa Hanson,41,Female,Terrymouth,76.77,Low
+CUST00639,Benjamin Matthews,49,Male,Dwaynechester,86.7,Low
+CUST00640,Larry Nguyen,51,Female,North Sharon,43.86,Medium
+CUST00641,Mark Edwards,32,Female,South Samantha,60.62,Medium
+CUST00642,Mr. Derek Boyd,56,Female,North Donnafurt,79.3,Low
+CUST00643,Travis Ashley,29,Male,Lake Megan,99.21,Low
+CUST00644,Gary Gomez,57,Male,Port Eric,62.3,Medium
+CUST00645,Javier Todd,52,Female,Lanemouth,73.31,Low
+CUST00646,Corey Caldwell,65,Female,Lake William,71.58,Low
+CUST00647,Zachary Knapp,61,Female,Tracybury,17.97,High
+CUST00648,Amber Wright,54,Male,Lake Carolineport,97.14,Low
+CUST00649,Barbara Thornton,58,Female,Brittanyville,6.91,High
+CUST00650,Devon Jensen,64,Female,New Isabella,9.74,High
+CUST00651,Joseph Jennings,42,Female,South Jorgeville,51.48,Medium
+CUST00652,Emily Stephens,23,Male,New Meganport,59.3,Medium
+CUST00653,Victor Castillo,45,Female,West Edwardport,39.11,High
+CUST00654,Dr. Christina Perry DDS,22,Male,South Kevin,85.8,Low
+CUST00655,Suzanne Fitzgerald,29,Female,Nicholasborough,58.84,Medium
+CUST00656,Michelle Hensley MD,40,Male,Lake Amanda,39.67,High
+CUST00657,Emily Mendoza DVM,27,Male,Aprilview,23.47,High
+CUST00658,Tara Sherman,33,Female,Lisamouth,44.2,Medium
+CUST00659,Isaac Black,29,Female,South Lisaville,44.88,Medium
+CUST00660,Corey Dixon,22,Female,South Adrianmouth,14.58,High
+CUST00661,Leonard Weaver,29,Male,New Pedro,58.79,Medium
+CUST00662,Suzanne Nelson,37,Female,Kellyfort,25.25,High
+CUST00663,Ashley Woods,54,Male,South Hunter,3.67,High
+CUST00664,Julia Bowen,54,Male,New Christopher,66.38,Medium
+CUST00665,Craig Daniel,61,Female,West Monica,84.42,Low
+CUST00666,Tiffany Patel,32,Female,New Christopher,58.54,Medium
+CUST00667,Corey Walker,37,Female,West Kimberly,20.58,High
+CUST00668,Michael King,26,Male,North Jennifer,98.67,Low
+CUST00669,Brittany Burton,43,Male,New Pamelachester,23.11,High
+CUST00670,Dylan Jennings,52,Female,Williamfort,64.0,Medium
+CUST00671,Samantha Gardner,22,Male,North Kimberly,18.0,High
+CUST00672,Eric Kaufman,31,Female,Port Katie,50.72,Medium
+CUST00673,Sandy Kelley,67,Female,Lake Johnmouth,14.83,High
+CUST00674,Eileen Olson,51,Male,Joshuaport,68.6,Medium
+CUST00675,Tonya Richardson,56,Male,Courtneymouth,63.91,Medium
+CUST00676,Russell Taylor,60,Female,Cooktown,25.42,High
+CUST00677,Samuel Riley,55,Female,Christianview,34.27,High
+CUST00678,Robert Schmitt,62,Female,North Lindsayberg,12.57,High
+CUST00679,Erica Moore,59,Female,New Allen,70.47,Low
+CUST00680,Kim Moore,67,Male,North Cindytown,67.34,Medium
+CUST00681,Cynthia Martin,25,Male,Holtbury,9.39,High
+CUST00682,Emily Parrish,22,Male,Jessicaview,44.38,Medium
+CUST00683,Cody Parker,51,Male,Bethfurt,17.71,High
+CUST00684,Brandi Butler,43,Male,Johnstonview,83.81,Low
+CUST00685,Amanda Brown,67,Female,Port Erin,68.32,Medium
+CUST00686,Ashley Matthews,25,Male,New Joelfort,61.78,Medium
+CUST00687,Ashley Dillon,29,Male,Westfort,57.06,Medium
+CUST00688,Jack Ferguson,63,Female,West Kristine,93.09,Low
+CUST00689,Alexander Munoz,36,Male,East Brianville,67.65,Medium
+CUST00690,Jesse Perkins,65,Male,Lake Sarah,65.89,Medium
+CUST00691,Rodney Fritz,45,Female,Lauraburgh,57.72,Medium
+CUST00692,Brandy Lopez,23,Male,Jakechester,99.94,Low
+CUST00693,Mrs. Dawn Chavez,58,Male,Josephchester,97.72,Low
+CUST00694,Dr. Kathy Bond,26,Male,Johnsonport,87.08,Low
+CUST00695,Brandon Barton,58,Male,South Paige,56.7,Medium
+CUST00696,Miss Michelle Calhoun,55,Female,Wilkinsonview,87.85,Low
+CUST00697,Nathaniel Moran,36,Female,Perkinsfurt,92.57,Low
+CUST00698,Kyle Jones,30,Male,Jenkinsfort,90.14,Low
+CUST00699,Mr. Christian Randolph IV,62,Male,Pamchester,31.72,High
+CUST00700,David Rios,24,Male,Georgefurt,37.57,High
+CUST00701,Regina Douglas,18,Female,West Samanthaborough,32.84,High
+CUST00702,Dylan Scott,32,Male,Jamesburgh,60.98,Medium
+CUST00703,Christopher Cannon,46,Male,Delacruzport,38.04,High
+CUST00704,Steven Rivera,49,Male,Port Karenborough,59.65,Medium
+CUST00705,William Miranda,55,Female,Alexanderton,44.44,Medium
+CUST00706,Debra Mccarty,25,Female,Kathrynbury,58.71,Medium
+CUST00707,Christopher White,19,Female,Garrettbury,64.26,Medium
+CUST00708,Carol Price,38,Female,Port Brookeberg,50.04,Medium
+CUST00709,Timothy Robinson,19,Female,East Matthewstad,95.15,Low
+CUST00710,Jennifer Oconnell,46,Female,Kennedyburgh,91.42,Low
+CUST00711,Christine Dalton,22,Female,Lake Nancy,10.89,High
+CUST00712,Henry Adams,32,Female,Port Catherine,52.66,Medium
+CUST00713,Rachel Rodriguez,60,Female,Bennettshire,47.67,Medium
+CUST00714,Susan Cooper,63,Female,Lake Nathaniel,54.94,Medium
+CUST00715,Melissa Bauer,60,Male,Moniquemouth,71.55,Low
+CUST00716,Jennifer Barry,60,Male,South Bryanview,82.24,Low
+CUST00717,Sean Fischer,32,Male,Jeremyfort,89.67,Low
+CUST00718,Robert Butler,68,Male,Josephburgh,65.47,Medium
+CUST00719,Larry Green,30,Female,Howardchester,19.72,High
+CUST00720,Anthony Wade,31,Male,Port Cameron,19.46,High
+CUST00721,Leslie Thompson,69,Female,Lake Isaiah,61.74,Medium
+CUST00722,Peter Morris,64,Female,Dawnside,30.73,High
+CUST00723,Mark Warren,33,Female,South Lisa,53.92,Medium
+CUST00724,Wanda Parrish,35,Female,Underwoodburgh,61.03,Medium
+CUST00725,Steven Drake,21,Female,New Lisaport,27.26,High
+CUST00726,Mrs. Monica Hawkins,28,Male,Port Leroyside,12.19,High
+CUST00727,Colin Haas,27,Male,Payneborough,68.11,Medium
+CUST00728,Kim Parker,24,Male,Ericafort,52.52,Medium
+CUST00729,Mr. Johnny Lang,59,Male,Lake Mark,10.69,High
+CUST00730,Dustin Holden,53,Female,New Nathan,25.66,High
+CUST00731,Catherine Weber,24,Female,Richardberg,48.35,Medium
+CUST00732,Jack Warren,62,Female,Anaview,55.02,Medium
+CUST00733,Robert Davis,30,Male,Bradleychester,11.23,High
+CUST00734,Stephanie Adams,38,Female,Brandonshire,63.8,Medium
+CUST00735,Brandon Lewis,43,Male,South Rachaelbury,59.35,Medium
+CUST00736,Roy Gardner,41,Female,New Katherineland,64.66,Medium
+CUST00737,Elizabeth Johnson,59,Female,Schneiderville,36.08,High
+CUST00738,Alexander Adams,66,Female,Marshallland,76.99,Low
+CUST00739,Sarah Burke,21,Female,Johnstonview,25.56,High
+CUST00740,Brandon Mosley,53,Female,West George,73.2,Low
+CUST00741,Marcus Gutierrez,42,Female,Bobbyhaven,67.14,Medium
+CUST00742,Joshua Gonzalez,27,Male,Port Patricia,76.67,Low
+CUST00743,Erin Huerta,22,Male,West Melissatown,42.39,Medium
+CUST00744,Paul Garcia,61,Female,Zamoraborough,23.52,High
+CUST00745,Martin English,38,Male,Christopherhaven,47.29,Medium
+CUST00746,Sarah Rodriguez,54,Male,Tylerview,17.84,High
+CUST00747,Nicole Powell,24,Female,Port Johnville,23.02,High
+CUST00748,Adam Underwood,26,Female,Matthewborough,63.8,Medium
+CUST00749,Kevin Perez,42,Female,West Justin,63.2,Medium
+CUST00750,Zachary Lyons,24,Male,West Mark,27.45,High
+CUST00751,Anna Lee,59,Female,East Tammy,67.58,Medium
+CUST00752,Jeffrey Moore,58,Male,Alexandertown,44.58,Medium
+CUST00753,Anthony Roth,41,Female,Lake Michaelland,1.58,High
+CUST00754,Daniel Smith,21,Female,New Richardside,81.87,Low
+CUST00755,Jean Wood,49,Male,Port Tonya,33.72,High
+CUST00756,Matthew Bowman,53,Female,West Angie,77.26,Low
+CUST00757,Anthony Kennedy,53,Male,New Marissa,64.53,Medium
+CUST00758,Amy Strickland,50,Male,Bradleybury,40.12,Medium
+CUST00759,Christopher Mcintosh,56,Female,Lake Kathleenton,34.36,High
+CUST00760,Melvin Hester,19,Female,Stanleyfort,44.24,Medium
+CUST00761,Scott Pope,44,Female,Teresamouth,80.04,Low
+CUST00762,Pamela Mccarthy,55,Female,West Morganview,54.0,Medium
+CUST00763,Michael Guzman,61,Male,East Brett,65.09,Medium
+CUST00764,Anthony Lane,39,Female,Leblancchester,45.69,Medium
+CUST00765,Heidi Bradley,61,Female,Williamtown,5.23,High
+CUST00766,Curtis Price,52,Female,Anthonymouth,36.29,High
+CUST00767,Brandi Anderson,69,Female,New Brian,44.64,Medium
+CUST00768,Dennis Jones,53,Male,Bruceton,58.05,Medium
+CUST00769,Cynthia Atkins,48,Male,Holtside,17.53,High
+CUST00770,Deanna Jones,33,Female,Freemanside,20.09,High
+CUST00771,Derrick Avery,33,Female,Warnerchester,9.67,High
+CUST00772,Nicolas Peterson,29,Female,Fowlerberg,34.76,High
+CUST00773,Rebecca Juarez,33,Female,Wallview,79.54,Low
+CUST00774,Michelle Jones,45,Male,Cranefort,23.46,High
+CUST00775,Christine Robinson DDS,22,Female,New Michael,15.24,High
+CUST00776,Sarah Nichols,61,Male,Lukebury,92.7,Low
+CUST00777,Jared Guzman,38,Female,North Scott,84.2,Low
+CUST00778,Matthew Wilson,35,Female,New Benjamin,62.36,Medium
+CUST00779,Steven Cummings,50,Male,Michaelburgh,75.53,Low
+CUST00780,Christopher Gross,55,Female,Harveyport,82.61,Low
+CUST00781,Sarah Craig,31,Female,Port Jessica,70.87,Low
+CUST00782,Melanie Richardson,67,Male,Davidfurt,30.31,High
+CUST00783,Megan Simon,38,Female,Tammyfort,36.01,High
+CUST00784,Ricardo Gutierrez,26,Male,East Johnstad,93.7,Low
+CUST00785,Oscar Nielsen,69,Female,Hallbury,30.55,High
+CUST00786,Susan Howard MD,21,Female,East Ronald,44.72,Medium
+CUST00787,Alan Williams,52,Female,East Elizabethport,51.57,Medium
+CUST00788,Stephen Baker,39,Female,Murphymouth,49.7,Medium
+CUST00789,Sergio Adams,59,Female,Davismouth,85.14,Low
+CUST00790,Lisa Nolan,59,Female,North Austin,93.06,Low
+CUST00791,Nicholas Smith,52,Female,Port Jose,81.74,Low
+CUST00792,Desiree Cox,47,Female,Amandachester,87.8,Low
+CUST00793,Richard Callahan,33,Male,Olsonberg,80.59,Low
+CUST00794,Lindsey Bailey,26,Male,North Barbaramouth,30.47,High
+CUST00795,Joshua Rivera,19,Male,Robertsonport,40.3,Medium
+CUST00796,Carmen Morgan,35,Female,Port Jane,69.5,Medium
+CUST00797,Daniel Hill,27,Male,Peterhaven,97.56,Low
+CUST00798,Lauren Moore,50,Female,West Donald,57.52,Medium
+CUST00799,Darlene Gray,18,Female,East David,60.64,Medium
+CUST00800,Steve Golden,63,Male,Lake Dwayne,89.83,Low
+CUST00801,Calvin Campbell,52,Male,South Anthony,31.75,High
+CUST00802,Angela Bush,30,Male,East Sydney,82.52,Low
+CUST00803,Larry Smith,38,Female,South Emmaport,12.18,High
+CUST00804,Jeffrey Martinez,32,Female,East Janet,50.61,Medium
+CUST00805,Scott Weiss,29,Female,Lake Sean,8.0,High
+CUST00806,Dylan Wu,45,Male,West Robertstad,12.2,High
+CUST00807,Deborah Meyer,37,Female,Novakbury,93.64,Low
+CUST00808,Devon Lee,23,Female,Aliceview,27.78,High
+CUST00809,Dana Smith,19,Female,Benjamintown,21.6,High
+CUST00810,Jordan Cunningham,48,Male,Samanthabury,36.48,High
+CUST00811,Brianna Flores,51,Female,Brandonborough,56.44,Medium
+CUST00812,Stacey Lee,28,Female,Port Sara,21.18,High
+CUST00813,Cindy Knight,32,Male,Rogersfort,5.78,High
+CUST00814,Thomas Wright,26,Male,West Shannon,43.03,Medium
+CUST00815,Kelly Hester,45,Female,Gallagherton,7.46,High
+CUST00816,Rachel Powell,24,Female,Piercebury,26.54,High
+CUST00817,Carrie Myers,50,Female,North Darleneland,69.16,Medium
+CUST00818,Linda Ward,57,Male,East Charles,63.32,Medium
+CUST00819,Timothy Cabrera,69,Male,Ramirezland,23.26,High
+CUST00820,Richard Nguyen,55,Male,Lisahaven,62.39,Medium
+CUST00821,Joseph Morris,54,Female,Alexanderton,72.43,Low
+CUST00822,Kenneth Lloyd,52,Male,Vegamouth,40.48,Medium
+CUST00823,Jamie Rubio,39,Female,Lake Franktown,52.55,Medium
+CUST00824,Natalie Garcia,39,Male,Hicksview,17.69,High
+CUST00825,Elizabeth Terry,19,Female,Port Juan,1.1,High
+CUST00826,Christy Perkins,55,Male,Richardsport,48.13,Medium
+CUST00827,Joshua Jones,40,Female,South Chad,58.21,Medium
+CUST00828,Cindy Johnson,22,Male,Lake Cindy,18.97,High
+CUST00829,Carlos Moran,43,Female,North Garrett,32.35,High
+CUST00830,Jerry Obrien,35,Male,Lake Robert,62.93,Medium
+CUST00831,Nancy Maldonado,53,Male,Galvanland,95.96,Low
+CUST00832,David Hudson,28,Male,North Arthur,10.97,High
+CUST00833,Tyler Smith,43,Female,Thomasport,49.93,Medium
+CUST00834,Christopher Shelton,69,Female,Allenhaven,15.0,High
+CUST00835,Joshua Acosta,57,Male,Jasonbury,73.74,Low
+CUST00836,Alyssa Nguyen,69,Male,Port Michael,37.59,High
+CUST00837,Heather Harrison,38,Female,North Donaldfurt,45.94,Medium
+CUST00838,Michael Villarreal,58,Female,North Andrew,89.21,Low
+CUST00839,Gregory Martin,26,Male,Michaelfurt,78.69,Low
+CUST00840,Anthony Taylor,65,Male,West Dakota,68.81,Medium
+CUST00841,Joshua Burns,67,Female,North Melindaton,27.94,High
+CUST00842,Wayne Hernandez,57,Male,North Kylechester,25.31,High
+CUST00843,Joshua Cox,51,Female,Collinberg,82.51,Low
+CUST00844,Kevin Hall,25,Male,Smithton,89.51,Low
+CUST00845,Brittany Romero,40,Female,West Hannah,61.39,Medium
+CUST00846,Andrew Russell,22,Female,New Eric,88.25,Low
+CUST00847,Melissa Owen,40,Male,Jenniferfort,98.83,Low
+CUST00848,Amanda Ochoa,25,Male,Johnsonville,4.78,High
+CUST00849,Michelle Lee,18,Male,Quinnchester,74.62,Low
+CUST00850,Kevin Bryant,52,Female,Craigstad,80.21,Low
+CUST00851,Nicole Marsh,37,Male,West Allison,3.56,High
+CUST00852,David Clark,48,Female,New Thomaston,38.76,High
+CUST00853,Heather Wilson,69,Male,East Cole,99.16,Low
+CUST00854,Justin Serrano,68,Female,Lindaburgh,94.23,Low
+CUST00855,Thomas Cook,22,Male,Lake Dannyside,35.48,High
+CUST00856,Charles Hamilton,49,Female,Gayborough,66.03,Medium
+CUST00857,Lauren Davis,55,Male,Lake Denise,26.5,High
+CUST00858,Kristen Howell,45,Male,Heatherhaven,8.22,High
+CUST00859,Robert Ward,57,Male,Landrystad,29.54,High
+CUST00860,Danielle Mcgee,32,Female,Davisborough,97.6,Low
+CUST00861,Wanda Beltran,53,Female,Lake Christian,1.04,High
+CUST00862,Debbie Dillon,58,Male,East Laura,26.07,High
+CUST00863,David Boyle,67,Female,Lake Anaside,95.98,Low
+CUST00864,Adam Mejia,29,Male,Blackstad,79.87,Low
+CUST00865,Matthew Vasquez,30,Male,East Christineview,98.0,Low
+CUST00866,Jonathan Watson,33,Female,West Stephanieview,92.03,Low
+CUST00867,Steven Taylor,51,Male,Lake Kellyhaven,61.65,Medium
+CUST00868,Emily Gutierrez,34,Female,Brownview,4.37,High
+CUST00869,Jason Brady,26,Male,Lake Jenniferbury,59.85,Medium
+CUST00870,Tonya Johnson,31,Female,North Marc,37.6,High
+CUST00871,Francisco Wagner,67,Female,East Cassieview,38.87,High
+CUST00872,Danielle Schultz,37,Male,Howardville,27.38,High
+CUST00873,Shannon Johnson,68,Female,Jennashire,67.6,Medium
+CUST00874,Michelle Cunningham,38,Male,Leahfurt,1.27,High
+CUST00875,Emily Bentley,47,Male,South Brandonburgh,67.15,Medium
+CUST00876,Michelle Pearson,29,Male,North Jeremyview,87.93,Low
+CUST00877,Jacqueline Russell,38,Male,Meredithstad,54.4,Medium
+CUST00878,Kelly Carter,25,Female,North Joel,22.11,High
+CUST00879,Jason Hunter,24,Male,Williamville,72.85,Low
+CUST00880,David Nguyen,28,Female,Port Thomasberg,65.62,Medium
+CUST00881,Dean Brown,60,Male,Williamsmouth,54.5,Medium
+CUST00882,Timothy Jackson,46,Male,Crawfordside,93.74,Low
+CUST00883,Danielle Webb,46,Male,East Christopherbury,16.48,High
+CUST00884,Colleen Fox,44,Female,New Michele,72.6,Low
+CUST00885,James Liu,68,Male,Lake Debbie,21.35,High
+CUST00886,Alisha Hamilton,30,Female,Angelaton,84.07,Low
+CUST00887,Michelle Bowers,50,Female,Patelberg,54.22,Medium
+CUST00888,Connie Keller,36,Male,North Amy,61.19,Medium
+CUST00889,Sheila Owens,56,Female,Danielborough,68.89,Medium
+CUST00890,Susan Ramos,54,Male,South Crystal,63.63,Medium
+CUST00891,Keith Gonzalez,33,Female,New Rhonda,16.08,High
+CUST00892,Phillip Park,22,Male,East Mark,24.67,High
+CUST00893,Jose Miller,57,Male,Stephanieburgh,99.18,Low
+CUST00894,Frances Heath,59,Female,Port Markmouth,40.15,Medium
+CUST00895,Brian Mitchell,27,Male,West Frederick,20.4,High
+CUST00896,Kimberly Rowe,56,Male,North Jenniferview,73.31,Low
+CUST00897,Joseph Dillon,58,Female,Stevechester,18.8,High
+CUST00898,Matthew Maxwell,69,Female,Murphystad,78.38,Low
+CUST00899,Joseph Garcia,43,Female,Lake Craig,0.52,High
+CUST00900,Elizabeth Newman,34,Female,Lake Melissa,3.53,High
+CUST00901,Sandra Wang,51,Male,Port Debra,20.25,High
+CUST00902,Riley Harris,28,Female,East Josephfort,36.79,High
+CUST00903,Clifford Hooper,23,Female,Shawnmouth,14.89,High
+CUST00904,Jessica Miles,21,Male,South Peterstad,50.21,Medium
+CUST00905,Jesus Brown,37,Female,West George,44.86,Medium
+CUST00906,Melissa Fleming,52,Female,Cainmouth,88.62,Low
+CUST00907,Brenda Wells,38,Female,New Jamestown,39.15,High
+CUST00908,Anthony Freeman,38,Female,Jeanside,69.56,Medium
+CUST00909,David Foster,21,Female,West Carolmouth,61.96,Medium
+CUST00910,Seth Buchanan,37,Male,Mikeshire,79.42,Low
+CUST00911,Makayla Walker,21,Male,Phillipsberg,58.82,Medium
+CUST00912,William Flores,41,Male,Madelineland,64.23,Medium
+CUST00913,David Lewis,69,Female,Kellieton,58.0,Medium
+CUST00914,Donald Jackson,41,Female,East Stevemouth,5.28,High
+CUST00915,Kevin Shea,36,Male,New Elizabethmouth,59.94,Medium
+CUST00916,Samuel Miller,36,Male,Michellemouth,2.29,High
+CUST00917,Crystal Hernandez,36,Female,North Christopher,63.65,Medium
+CUST00918,Karen Gross,29,Female,Sarahshire,69.54,Medium
+CUST00919,Allison Morales,48,Female,Carriestad,98.2,Low
+CUST00920,Mrs. Heather Kirby DDS,65,Male,Port Jamesberg,51.73,Medium
+CUST00921,John Hunter,66,Male,Vernonburgh,14.75,High
+CUST00922,Martin Lee,69,Male,Seanshire,23.59,High
+CUST00923,Brenda Hamilton,64,Male,West Amy,59.82,Medium
+CUST00924,Patricia Le,62,Male,South Jennifer,73.36,Low
+CUST00925,Jay Ruiz,21,Female,East Jon,42.12,Medium
+CUST00926,Steve Wang,44,Male,Kristinafort,78.57,Low
+CUST00927,Catherine Miles,31,Female,West Bonnie,40.99,Medium
+CUST00928,Melanie Donaldson,26,Female,West Tinaville,38.38,High
+CUST00929,Sophia Lucas,69,Male,Gonzalezshire,58.78,Medium
+CUST00930,Sarah Freeman,20,Male,Lake Joshua,97.96,Low
+CUST00931,Valerie King,47,Female,Josephshire,70.03,Low
+CUST00932,Manuel Stewart,23,Male,Millerfort,58.65,Medium
+CUST00933,Jody Shaw,68,Male,Olsonton,92.96,Low
+CUST00934,Rebecca Berry,52,Female,Port Jeffrey,5.61,High
+CUST00935,Sandy Barber,22,Male,Molinamouth,22.55,High
+CUST00936,Samantha Collins,37,Male,East Benjaminview,46.17,Medium
+CUST00937,Ann Conway,22,Female,Stephaniehaven,43.52,Medium
+CUST00938,Edward Davis,21,Female,Silvaton,13.35,High
+CUST00939,Andrew Humphrey,67,Male,New Jenniferport,72.79,Low
+CUST00940,Jeremiah Newman,53,Female,Jamesfort,43.69,Medium
+CUST00941,Linda Rowland,63,Female,Lake Anthony,5.73,High
+CUST00942,Mr. Kyle Goodwin MD,48,Female,Julieside,13.13,High
+CUST00943,Benjamin Mcdonald,53,Male,Burnsberg,65.7,Medium
+CUST00944,Travis Santana,61,Female,Randallstad,6.9,High
+CUST00945,Mike Davis,45,Male,Lake Mary,28.22,High
+CUST00946,Amanda Alvarez,45,Female,Barnesshire,24.7,High
+CUST00947,Chase Scott,33,Female,Michaelport,24.95,High
+CUST00948,Jeffery Garcia,59,Male,Johnland,75.94,Low
+CUST00949,Stephanie Reyes,61,Male,Jillstad,77.67,Low
+CUST00950,Jessica Davis,60,Female,West Barbara,48.76,Medium
+CUST00951,Stacey Hamilton,60,Male,New Janicehaven,61.97,Medium
+CUST00952,Christopher Gonzalez,67,Male,Leeside,34.59,High
+CUST00953,Scott Colon,23,Male,Hesterview,77.19,Low
+CUST00954,William Anderson,49,Female,Lyonsberg,23.68,High
+CUST00955,Kelsey Evans,41,Male,South Manuelstad,54.83,Medium
+CUST00956,Sandra Montgomery,38,Female,Benjaminchester,88.21,Low
+CUST00957,Sarah Orozco,31,Male,East Andrew,82.79,Low
+CUST00958,Jacqueline Shaw,38,Female,Port Joseland,49.45,Medium
+CUST00959,Christian Brown,40,Female,New Juliemouth,14.5,High
+CUST00960,Travis Gonzalez,66,Male,Hensonport,19.12,High
+CUST00961,Michelle Garrett,38,Female,Allentown,30.87,High
+CUST00962,Nicole Guerrero,58,Male,Moonfort,96.74,Low
+CUST00963,Jeffrey Moreno,21,Male,West Jamesborough,15.12,High
+CUST00964,Dwayne Arellano,24,Female,North Alextown,25.1,High
+CUST00965,Daniel Jennings,34,Female,South Robin,56.12,Medium
+CUST00966,David Davis,51,Female,Marshallport,11.48,High
+CUST00967,Jaime Price,58,Male,Judyland,72.28,Low
+CUST00968,Robert Rowe,34,Female,Lake Bryanport,70.78,Low
+CUST00969,Kimberly Dunn,23,Female,North Ashley,8.17,High
+CUST00970,Ashley Smith,38,Male,Brittanyton,48.47,Medium
+CUST00971,Kathy Mclaughlin,65,Male,East James,94.57,Low
+CUST00972,Brittany Gomez,51,Female,Williamhaven,66.9,Medium
+CUST00973,Evelyn Reynolds,56,Female,Desireeville,41.18,Medium
+CUST00974,Antonio Sosa,64,Female,Pinedaview,29.06,High
+CUST00975,Lauren Hurst,27,Male,Lake Samantha,11.19,High
+CUST00976,Jennifer Baker MD,66,Female,Andersonfort,5.2,High
+CUST00977,Chelsea Day,38,Female,Meaganport,33.98,High
+CUST00978,Lisa Coleman,21,Female,Cassandraberg,54.48,Medium
+CUST00979,James Davis,32,Female,Blackton,75.41,Low
+CUST00980,Anthony Wilson,32,Female,Scotthaven,12.63,High
+CUST00981,Brent Weber,31,Male,West Tyler,16.16,High
+CUST00982,Zachary Skinner,57,Female,Adamfurt,94.66,Low
+CUST00983,Robert Butler,66,Male,Jamesfurt,75.07,Low
+CUST00984,Erik King,20,Female,New Mark,55.25,Medium
+CUST00985,Cindy Medina,59,Female,Port Brandonton,28.24,High
+CUST00986,Diana Martin,56,Female,Jonesside,79.83,Low
+CUST00987,Kayla Kennedy,67,Male,West Jonathan,45.17,Medium
+CUST00988,Deborah Lopez,68,Male,Kristaton,77.56,Low
+CUST00989,William Barnes,27,Female,Austinland,20.38,High
+CUST00990,Whitney Santos,45,Male,New Christina,28.71,High
+CUST00991,Elizabeth Chen,38,Female,Amyside,57.76,Medium
+CUST00992,Walter Ochoa,64,Male,Martinberg,79.79,Low
+CUST00993,Tammy Weaver,57,Female,North Andreashire,91.51,Low
+CUST00994,Alison Rodriguez,37,Female,South Robert,15.8,High
+CUST00995,Carrie Kirby,24,Female,South Loretta,79.33,Low
+CUST00996,Samuel Patterson,20,Male,North Williamshire,85.72,Low
+CUST00997,Ronald Watson,57,Female,West Robertfort,27.69,High
+CUST00998,Jonathan Stephenson,18,Male,Santiagoburgh,14.07,High
+CUST00999,Teresa Levy,54,Female,Myersburgh,18.42,High
+CUST01000,Ivan Huang,60,Male,Gentryport,65.43,Medium

@@ -1,0 +1,24 @@
+name: customer360_intelligence_suite
+version: '1.0'
+config-version: 2
+
+profile: customer360_profile
+
+model-paths: ["dbt_customer360/models"]
+clean-targets: ["dbt_target", "target", "dbt_modules"]
+models:
+  customer360_intelligence_suite:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+      +meta:
+        owner: shruti@yourdomain.com
+        maturity: high
+
+
+# Optional: quoting behavior
+quoting:
+  database: false
+  schema: false
+  identifier: false

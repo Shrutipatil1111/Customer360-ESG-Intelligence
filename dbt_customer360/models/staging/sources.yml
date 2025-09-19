@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    database: customer360
+    schema: public
+    tables:
+      - name: raw_customers
+      - name: raw_transactions
+      - name: raw_support_logs
+      - name: raw_product_catalog
+      - name: raw_campaigns
+      - name: raw_campaign_responses
+      - name: raw_employee_actions
+      - name: raw_regulatory_flags
+      - name: raw_web_activity

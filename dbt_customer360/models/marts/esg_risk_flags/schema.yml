@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: esg_risk_flags
+    description: >
+      Flags customers based on ESG scores and regulatory signals.
+      Used for compliance, sustainability, and risk segmentation.
+
+    tags: ["customer360", "esg", "risk"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier
+        tests:
+          - not_null
+          - unique
+
+      - name: esg_score
+        description: Composite ESG score across environmental, social, and governance dimensions
+
+      - name: esg_risk_flag
+        description: True if ESG score is below threshold
+
+      - name: risk_category
+        description: Risk tier based on ESG score
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["High Risk", "Moderate Risk", "Low Risk"]

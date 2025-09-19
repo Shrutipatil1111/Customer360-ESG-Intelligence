@@ -1,0 +1,501 @@
+product_id,product_name,category,price,launch_date,esg_tag
+PROD00001,Likely Max,Home,798.58,2024-01-21,Sustainable
+PROD00002,Practice Go,Financial Services,602.67,2022-09-10,Sustainable
+PROD00003,Drive Lite,Home,108.98,2022-08-26,Recyclable
+PROD00004,American Max,Electronics,605.1,2025-06-23,None
+PROD00005,Black Plus,Apparel,65.85,2023-03-29,None
+PROD00006,Clearly Plus,Apparel,220.22,2025-03-14,Sustainable
+PROD00007,Various Max,Electronics,621.31,2023-05-03,Recyclable
+PROD00008,Maybe X,Electronics,437.63,2025-05-07,Ethical
+PROD00009,Social Plus,Home,405.86,2024-01-24,Sustainable
+PROD00010,Expert Plus,Financial Services,372.7,2023-07-29,Recyclable
+PROD00011,Prevent X,Home,622.2,2025-01-11,Ethical
+PROD00012,Pressure Pro,Financial Services,596.49,2023-01-21,Sustainable
+PROD00013,Such Lite,Home,683.5,2023-03-24,Recyclable
+PROD00014,Partner Max,Apparel,949.4,2023-04-20,None
+PROD00015,Stage X,Apparel,391.56,2024-01-06,Sustainable
+PROD00016,Same Lite,Apparel,687.39,2024-04-12,Recyclable
+PROD00017,Recognize Plus,Home,613.9,2023-11-01,None
+PROD00018,May Plus,Home,910.23,2023-06-29,Ethical
+PROD00019,Hit Max,Financial Services,757.81,2022-09-03,Recyclable
+PROD00020,Stage Plus,Apparel,551.24,2024-12-05,Sustainable
+PROD00021,Scene Go,Home,843.86,2024-03-23,Recyclable
+PROD00022,Near Plus,Apparel,895.88,2025-06-02,Recyclable
+PROD00023,Something X,Financial Services,333.28,2025-02-11,Recyclable
+PROD00024,Rule Max,Financial Services,54.78,2023-06-06,Ethical
+PROD00025,Writer Go,Financial Services,749.85,2022-11-03,Recyclable
+PROD00026,Surface X,Financial Services,363.19,2024-02-15,Ethical
+PROD00027,Will Max,Financial Services,283.24,2023-04-07,Ethical
+PROD00028,Owner Lite,Electronics,83.81,2023-07-10,None
+PROD00029,Beat Plus,Financial Services,400.93,2023-08-19,Ethical
+PROD00030,Us Plus,Home,817.31,2023-05-22,None
+PROD00031,Day Plus,Home,792.27,2024-02-07,Recyclable
+PROD00032,Democrat Max,Apparel,364.88,2024-10-17,Sustainable
+PROD00033,Property Go,Home,851.54,2024-03-11,Recyclable
+PROD00034,Region Lite,Electronics,72.92,2022-11-25,Ethical
+PROD00035,Education Lite,Financial Services,669.26,2024-04-06,Recyclable
+PROD00036,Operation X,Apparel,888.34,2024-03-31,Recyclable
+PROD00037,Fight Plus,Electronics,971.99,2024-09-18,None
+PROD00038,Many X,Electronics,565.66,2024-09-22,None
+PROD00039,See Lite,Home,50.03,2022-10-13,None
+PROD00040,Price Pro,Apparel,35.16,2024-06-19,Sustainable
+PROD00041,Office Go,Home,896.81,2024-08-02,Recyclable
+PROD00042,Sign Lite,Electronics,513.48,2023-11-03,None
+PROD00043,Message Plus,Home,608.37,2025-03-24,Recyclable
+PROD00044,Serious Go,Electronics,236.51,2023-08-11,Sustainable
+PROD00045,Company X,Home,697.84,2024-12-11,None
+PROD00046,Attack Max,Apparel,810.04,2023-07-23,Recyclable
+PROD00047,Energy Max,Apparel,461.97,2024-08-03,Ethical
+PROD00048,Science X,Financial Services,893.63,2025-02-09,Recyclable
+PROD00049,Election Pro,Apparel,130.87,2024-11-13,Ethical
+PROD00050,Consider X,Apparel,118.95,2022-09-10,Ethical
+PROD00051,Themselves Plus,Apparel,10.52,2024-03-21,Ethical
+PROD00052,Pull Pro,Home,16.88,2022-09-14,Recyclable
+PROD00053,Its Plus,Electronics,489.98,2025-03-31,Recyclable
+PROD00054,Civil Max,Apparel,344.24,2024-11-29,None
+PROD00055,Tonight Go,Apparel,226.58,2022-09-30,Recyclable
+PROD00056,Population Pro,Financial Services,369.99,2023-02-16,None
+PROD00057,Risk Lite,Financial Services,254.41,2024-12-08,Recyclable
+PROD00058,Be Pro,Home,307.87,2023-12-18,Ethical
+PROD00059,Continue Plus,Electronics,274.11,2023-07-05,None
+PROD00060,Decide Plus,Financial Services,60.96,2023-03-24,Ethical
+PROD00061,Level Lite,Electronics,638.01,2023-08-27,Recyclable
+PROD00062,Represent Go,Electronics,494.56,2023-09-17,None
+PROD00063,Clear X,Financial Services,596.77,2024-01-24,Sustainable
+PROD00064,Certain Lite,Financial Services,245.26,2024-03-03,None
+PROD00065,Impact Go,Financial Services,475.6,2022-08-24,None
+PROD00066,Free Go,Apparel,540.42,2024-12-20,Sustainable
+PROD00067,Rest X,Electronics,159.21,2022-12-10,Recyclable
+PROD00068,Out Plus,Financial Services,50.37,2023-05-20,Recyclable
+PROD00069,Girl Plus,Home,228.04,2023-11-21,None
+PROD00070,Hospital Plus,Home,234.23,2023-07-27,Recyclable
+PROD00071,Affect Max,Financial Services,941.12,2023-12-10,Ethical
+PROD00072,Talk Lite,Home,937.36,2024-07-16,Sustainable
+PROD00073,Bit Max,Financial Services,737.86,2023-12-15,Ethical
+PROD00074,Too Max,Home,878.57,2022-10-06,Ethical
+PROD00075,Seven Lite,Financial Services,183.21,2023-02-16,None
+PROD00076,Anyone Go,Financial Services,534.35,2025-02-01,Ethical
+PROD00077,Sense X,Financial Services,965.77,2023-03-15,Recyclable
+PROD00078,Partner Pro,Financial Services,636.77,2024-12-12,Ethical
+PROD00079,National Pro,Home,703.35,2025-02-27,None
+PROD00080,Interest Go,Financial Services,888.22,2023-09-06,None
+PROD00081,Sign Plus,Financial Services,852.42,2024-03-29,None
+PROD00082,Matter X,Financial Services,899.57,2024-12-09,Recyclable
+PROD00083,Boy Lite,Home,378.56,2025-04-30,None
+PROD00084,Treat Pro,Electronics,15.01,2024-04-10,Sustainable
+PROD00085,Move X,Apparel,490.76,2025-03-18,Recyclable
+PROD00086,Set Go,Electronics,232.03,2022-09-08,None
+PROD00087,Able Lite,Electronics,498.95,2025-07-25,Sustainable
+PROD00088,Yet Pro,Financial Services,653.14,2022-11-13,None
+PROD00089,And Max,Electronics,314.98,2024-03-28,Recyclable
+PROD00090,Total Plus,Home,374.04,2023-10-20,Ethical
+PROD00091,Dog Lite,Apparel,593.97,2025-02-21,None
+PROD00092,Base X,Home,893.13,2025-04-15,Recyclable
+PROD00093,Far Max,Apparel,356.58,2024-04-25,Recyclable
+PROD00094,Wonder Go,Home,497.59,2025-04-06,Sustainable
+PROD00095,Cold Pro,Electronics,504.2,2024-12-06,Recyclable
+PROD00096,Thank X,Financial Services,649.02,2024-07-25,Sustainable
+PROD00097,Already Go,Financial Services,475.25,2025-03-30,Ethical
+PROD00098,Style Go,Apparel,376.46,2022-08-28,Sustainable
+PROD00099,Can X,Financial Services,337.44,2025-03-04,Recyclable
+PROD00100,Attack Max,Home,963.98,2025-01-14,None
+PROD00101,Be Pro,Home,312.64,2024-12-05,Sustainable
+PROD00102,Best Pro,Electronics,323.75,2022-12-12,Sustainable
+PROD00103,Entire Go,Electronics,400.74,2022-09-16,None
+PROD00104,Size Plus,Home,574.36,2025-04-02,Sustainable
+PROD00105,Along Go,Financial Services,674.43,2024-05-31,Ethical
+PROD00106,Before Go,Home,523.15,2024-12-19,None
+PROD00107,Base Pro,Electronics,850.18,2024-09-16,Sustainable
+PROD00108,Speak X,Apparel,365.9,2022-09-30,Ethical
+PROD00109,Recent Pro,Home,425.58,2023-09-20,Ethical
+PROD00110,Lose Max,Financial Services,914.11,2023-11-11,Recyclable
+PROD00111,More Pro,Electronics,631.62,2024-12-08,Sustainable
+PROD00112,Mean Lite,Financial Services,704.95,2025-07-03,None
+PROD00113,Baby X,Financial Services,887.75,2024-01-13,Sustainable
+PROD00114,Stop Lite,Apparel,103.04,2024-05-12,Recyclable
+PROD00115,Should Go,Apparel,334.87,2023-11-26,Sustainable
+PROD00116,Site Max,Apparel,293.68,2023-07-24,Recyclable
+PROD00117,Religious X,Apparel,257.75,2024-12-04,Sustainable
+PROD00118,Forget Plus,Home,366.59,2024-10-23,Sustainable
+PROD00119,Beautiful Pro,Electronics,829.59,2024-06-17,Ethical
+PROD00120,Hundred Pro,Financial Services,626.66,2022-10-29,Sustainable
+PROD00121,Parent Go,Electronics,202.44,2024-02-12,Recyclable
+PROD00122,Officer Plus,Home,641.06,2023-09-03,None
+PROD00123,Myself Lite,Electronics,969.84,2023-11-16,None
+PROD00124,Hot Max,Home,797.23,2022-08-28,Ethical
+PROD00125,A Pro,Financial Services,746.6,2023-06-22,Ethical
+PROD00126,Pay Max,Apparel,963.02,2022-11-16,None
+PROD00127,Book Go,Electronics,691.61,2024-08-15,Sustainable
+PROD00128,Least Pro,Apparel,164.87,2025-02-26,Ethical
+PROD00129,Ever Max,Apparel,102.93,2025-04-04,Sustainable
+PROD00130,Certain Max,Electronics,287.13,2023-07-21,None
+PROD00131,Method Pro,Home,660.54,2024-05-24,Recyclable
+PROD00132,Help X,Electronics,425.4,2024-07-14,Ethical
+PROD00133,True Pro,Financial Services,167.06,2025-06-19,Sustainable
+PROD00134,Book Pro,Electronics,124.91,2023-02-19,Sustainable
+PROD00135,School Go,Electronics,318.3,2024-05-03,None
+PROD00136,General X,Electronics,479.43,2024-06-23,Sustainable
+PROD00137,They Max,Financial Services,808.84,2025-06-09,Ethical
+PROD00138,Ability Plus,Apparel,439.51,2023-05-04,Ethical
+PROD00139,Chair Go,Apparel,949.65,2023-06-07,None
+PROD00140,Forget Go,Financial Services,380.87,2025-07-03,Recyclable
+PROD00141,Summer X,Apparel,506.03,2024-02-08,Recyclable
+PROD00142,Single Go,Electronics,171.31,2024-11-16,Sustainable
+PROD00143,To X,Home,944.81,2023-06-06,None
+PROD00144,Age Go,Financial Services,940.83,2024-03-15,Recyclable
+PROD00145,Night Go,Apparel,577.63,2022-12-23,Sustainable
+PROD00146,Teach Max,Electronics,550.16,2024-12-01,None
+PROD00147,Force Max,Home,822.22,2022-09-27,Recyclable
+PROD00148,Author Pro,Home,203.83,2023-03-05,Sustainable
+PROD00149,Cold Go,Home,383.49,2024-10-05,Sustainable
+PROD00150,These Pro,Apparel,686.18,2023-05-02,Sustainable
+PROD00151,Woman X,Financial Services,391.54,2024-02-23,Recyclable
+PROD00152,Fast Max,Apparel,816.32,2023-04-29,Ethical
+PROD00153,View Max,Financial Services,695.96,2024-01-11,Ethical
+PROD00154,Bit Plus,Home,878.7,2025-04-07,None
+PROD00155,Listen Max,Electronics,967.9,2023-01-30,Recyclable
+PROD00156,Rest X,Electronics,753.11,2023-11-12,None
+PROD00157,Surface Pro,Electronics,734.33,2024-01-01,Sustainable
+PROD00158,Affect X,Electronics,778.65,2024-02-18,Ethical
+PROD00159,Return Pro,Apparel,566.25,2023-07-23,Ethical
+PROD00160,Say Go,Home,753.36,2025-02-10,None
+PROD00161,Generation Lite,Electronics,383.95,2024-01-14,Recyclable
+PROD00162,Around Lite,Financial Services,828.19,2024-06-14,Ethical
+PROD00163,Congress X,Home,108.99,2023-06-21,Sustainable
+PROD00164,Many Go,Electronics,906.33,2024-01-13,Sustainable
+PROD00165,Need X,Home,957.23,2023-05-17,Recyclable
+PROD00166,Particular Pro,Financial Services,577.7,2025-01-05,Recyclable
+PROD00167,End Go,Electronics,100.79,2024-08-01,Recyclable
+PROD00168,World X,Financial Services,675.79,2025-03-13,None
+PROD00169,Pretty X,Home,783.48,2025-03-20,Sustainable
+PROD00170,Same Max,Electronics,499.48,2025-05-18,Sustainable
+PROD00171,Center X,Home,65.31,2025-02-06,None
+PROD00172,Member Plus,Electronics,357.41,2023-06-27,Sustainable
+PROD00173,Employee Lite,Financial Services,691.15,2023-02-19,None
+PROD00174,Health Max,Electronics,110.11,2024-04-05,Sustainable
+PROD00175,Lot X,Electronics,230.35,2023-02-01,Ethical
+PROD00176,Performance Max,Home,709.18,2025-07-31,Sustainable
+PROD00177,Nature Max,Electronics,240.9,2023-10-14,Recyclable
+PROD00178,Next Go,Electronics,376.94,2024-10-19,None
+PROD00179,Add Go,Home,908.62,2023-12-21,Recyclable
+PROD00180,Another Go,Financial Services,382.5,2024-06-23,Sustainable
+PROD00181,Case Lite,Electronics,384.21,2022-08-27,None
+PROD00182,Today X,Apparel,907.29,2023-09-29,Sustainable
+PROD00183,Available Go,Home,261.15,2022-12-12,Recyclable
+PROD00184,Imagine Go,Apparel,65.74,2022-10-15,Sustainable
+PROD00185,Want Max,Electronics,824.56,2023-07-05,None
+PROD00186,Five Pro,Home,587.54,2024-02-20,None
+PROD00187,These Pro,Home,482.94,2024-10-21,Sustainable
+PROD00188,Manager Go,Electronics,231.36,2025-03-10,None
+PROD00189,Involve Max,Financial Services,978.12,2023-01-23,Recyclable
+PROD00190,There Pro,Home,892.23,2023-04-13,Recyclable
+PROD00191,With Go,Home,919.92,2024-03-03,Ethical
+PROD00192,Stop Max,Home,969.61,2024-09-28,Recyclable
+PROD00193,Source Go,Electronics,224.64,2023-10-15,Ethical
+PROD00194,Defense X,Electronics,631.28,2025-01-14,Recyclable
+PROD00195,Grow Go,Financial Services,739.73,2023-06-17,None
+PROD00196,List Lite,Apparel,950.91,2022-10-14,None
+PROD00197,White X,Financial Services,115.69,2024-07-07,Ethical
+PROD00198,Arm X,Apparel,196.24,2022-12-27,Recyclable
+PROD00199,Its Pro,Apparel,237.1,2022-12-23,Ethical
+PROD00200,Treatment Lite,Electronics,974.65,2024-06-04,None
+PROD00201,Wonder Max,Apparel,41.99,2023-11-15,Ethical
+PROD00202,Yes Plus,Electronics,815.66,2024-03-25,Recyclable
+PROD00203,Customer Plus,Electronics,141.85,2023-03-21,Sustainable
+PROD00204,Various Plus,Apparel,950.3,2023-11-18,None
+PROD00205,Tend Lite,Home,919.98,2024-08-13,Sustainable
+PROD00206,Yet Lite,Apparel,867.4,2024-05-08,Sustainable
+PROD00207,Later Go,Home,417.14,2023-05-15,None
+PROD00208,While X,Apparel,987.4,2023-01-18,Sustainable
+PROD00209,Kid Plus,Electronics,752.08,2023-02-09,Ethical
+PROD00210,Drop Lite,Home,843.7,2024-04-17,None
+PROD00211,Development Max,Apparel,46.45,2025-02-08,Sustainable
+PROD00212,Thank Pro,Electronics,65.81,2023-08-22,None
+PROD00213,Know Go,Electronics,539.0,2024-10-06,None
+PROD00214,Doctor Pro,Home,559.88,2024-07-07,None
+PROD00215,Commercial Lite,Electronics,759.51,2023-05-21,Ethical
+PROD00216,Year Plus,Electronics,456.04,2024-03-20,Sustainable
+PROD00217,Think Pro,Home,281.98,2023-07-09,Ethical
+PROD00218,Information Pro,Electronics,674.98,2024-12-23,Recyclable
+PROD00219,Turn Lite,Financial Services,275.99,2023-01-05,Sustainable
+PROD00220,Very Go,Apparel,525.1,2025-08-20,None
+PROD00221,Must Plus,Home,314.7,2022-12-16,None
+PROD00222,Task Lite,Financial Services,565.33,2023-04-19,None
+PROD00223,City Go,Electronics,594.06,2024-08-01,Recyclable
+PROD00224,Month X,Home,757.59,2023-03-06,Recyclable
+PROD00225,Use Go,Apparel,806.99,2024-12-18,None
+PROD00226,Laugh Max,Financial Services,24.4,2024-05-27,Ethical
+PROD00227,Summer Plus,Apparel,640.28,2025-05-10,Recyclable
+PROD00228,Light X,Home,905.12,2025-02-11,Ethical
+PROD00229,Page Go,Apparel,456.4,2024-11-19,None
+PROD00230,Agree Max,Apparel,625.87,2025-02-13,None
+PROD00231,Type X,Electronics,798.51,2023-11-25,Recyclable
+PROD00232,Economy Pro,Electronics,497.2,2024-09-12,Ethical
+PROD00233,Society Max,Financial Services,55.4,2024-08-04,Recyclable
+PROD00234,Form Go,Apparel,335.46,2023-08-10,Recyclable
+PROD00235,Phone Plus,Financial Services,348.15,2025-03-25,Recyclable
+PROD00236,Quite Pro,Home,136.77,2024-11-20,Sustainable
+PROD00237,Nor X,Apparel,700.69,2024-11-14,Sustainable
+PROD00238,Bad Lite,Financial Services,352.21,2023-07-30,None
+PROD00239,Our Go,Home,520.08,2025-01-02,None
+PROD00240,Like Go,Electronics,200.37,2023-03-22,Sustainable
+PROD00241,Two Lite,Electronics,351.63,2023-01-08,Ethical
+PROD00242,Pull Go,Apparel,97.82,2023-03-09,Sustainable
+PROD00243,Doctor Lite,Electronics,362.43,2024-10-25,None
+PROD00244,Them Pro,Electronics,508.38,2024-05-17,Recyclable
+PROD00245,North X,Electronics,101.37,2025-06-02,Recyclable
+PROD00246,Point Go,Apparel,90.94,2024-07-25,None
+PROD00247,Agreement Go,Home,383.51,2023-07-24,Sustainable
+PROD00248,Number Pro,Financial Services,808.14,2024-02-13,None
+PROD00249,Catch Plus,Electronics,986.39,2024-12-29,Recyclable
+PROD00250,Move X,Financial Services,489.68,2024-07-18,Recyclable
+PROD00251,Data Plus,Home,535.95,2024-05-02,None
+PROD00252,Start Lite,Apparel,46.32,2024-06-24,Ethical
+PROD00253,Leader Go,Home,690.29,2023-09-07,None
+PROD00254,Little Go,Home,536.79,2025-02-24,Sustainable
+PROD00255,Effort Max,Apparel,360.61,2023-09-17,Ethical
+PROD00256,Only Plus,Financial Services,276.55,2024-06-05,Ethical
+PROD00257,Score X,Apparel,568.33,2024-11-08,None
+PROD00258,To Max,Apparel,334.22,2025-08-05,Sustainable
+PROD00259,Peace X,Electronics,349.5,2025-05-10,Recyclable
+PROD00260,Good Plus,Apparel,791.28,2025-06-04,Recyclable
+PROD00261,Worker Pro,Home,588.36,2024-05-18,None
+PROD00262,Player X,Home,747.99,2023-11-26,Recyclable
+PROD00263,Face Pro,Home,384.98,2024-03-07,Ethical
+PROD00264,Position X,Financial Services,649.46,2023-09-20,Recyclable
+PROD00265,Cell X,Financial Services,503.27,2024-08-11,Ethical
+PROD00266,Nation Pro,Electronics,244.85,2025-04-07,Sustainable
+PROD00267,Kind Plus,Apparel,371.7,2023-10-07,Recyclable
+PROD00268,Another X,Apparel,194.7,2023-12-05,Ethical
+PROD00269,Summer Pro,Home,65.1,2023-09-10,None
+PROD00270,Recently Lite,Home,529.27,2025-05-03,Recyclable
+PROD00271,Message Plus,Financial Services,997.28,2023-05-04,None
+PROD00272,Once X,Financial Services,969.78,2024-02-27,None
+PROD00273,Keep Pro,Apparel,975.32,2023-04-09,Recyclable
+PROD00274,Above Pro,Apparel,671.96,2024-09-17,None
+PROD00275,In X,Home,539.69,2023-11-28,Recyclable
+PROD00276,Within Max,Electronics,771.8,2023-10-17,Sustainable
+PROD00277,Reason X,Apparel,713.84,2025-08-08,Sustainable
+PROD00278,Second Plus,Financial Services,249.99,2024-10-24,Sustainable
+PROD00279,Interview Max,Apparel,770.1,2022-08-31,Sustainable
+PROD00280,Chance Lite,Apparel,162.82,2024-09-06,Recyclable
+PROD00281,No Max,Home,597.94,2023-03-09,Ethical
+PROD00282,Think Max,Financial Services,143.07,2024-08-12,Sustainable
+PROD00283,Enter Max,Financial Services,209.71,2024-03-09,Recyclable
+PROD00284,Relationship X,Financial Services,262.09,2025-04-05,Recyclable
+PROD00285,Church Lite,Electronics,125.53,2024-05-25,Recyclable
+PROD00286,Area X,Apparel,417.72,2022-09-27,Ethical
+PROD00287,Best Lite,Electronics,852.22,2024-02-24,None
+PROD00288,Present Pro,Apparel,133.05,2022-10-17,None
+PROD00289,Likely Pro,Electronics,212.95,2022-10-26,Ethical
+PROD00290,Appear Max,Electronics,743.71,2023-01-07,Recyclable
+PROD00291,Drop Lite,Financial Services,783.7,2024-07-03,None
+PROD00292,Add Lite,Electronics,209.61,2024-03-11,Sustainable
+PROD00293,Most X,Electronics,194.54,2024-07-12,Ethical
+PROD00294,Four X,Apparel,527.83,2022-09-20,Ethical
+PROD00295,Factor Go,Electronics,592.42,2025-05-03,Recyclable
+PROD00296,Current X,Financial Services,444.74,2025-01-17,Ethical
+PROD00297,Record Max,Home,627.86,2024-08-19,Recyclable
+PROD00298,Poor Max,Home,507.69,2025-03-21,Ethical
+PROD00299,Western Pro,Electronics,397.57,2022-12-09,Recyclable
+PROD00300,Letter Go,Electronics,907.41,2023-08-18,Recyclable
+PROD00301,Over Plus,Home,437.21,2023-02-18,Ethical
+PROD00302,Main Go,Home,341.56,2025-05-25,Sustainable
+PROD00303,Note X,Home,879.84,2024-04-15,Recyclable
+PROD00304,High X,Apparel,894.95,2024-04-28,None
+PROD00305,Cultural X,Apparel,754.88,2024-02-22,None
+PROD00306,My Lite,Home,746.51,2022-12-11,Sustainable
+PROD00307,Believe Lite,Apparel,716.92,2025-01-22,Recyclable
+PROD00308,Ever X,Apparel,348.66,2023-11-29,None
+PROD00309,Election Plus,Home,385.03,2022-11-11,Recyclable
+PROD00310,Say Go,Financial Services,403.31,2025-04-07,None
+PROD00311,Support X,Electronics,491.49,2022-10-31,Recyclable
+PROD00312,Top Max,Electronics,722.84,2024-09-10,Recyclable
+PROD00313,Discussion Go,Home,569.85,2022-09-27,None
+PROD00314,Control Max,Home,352.24,2024-10-22,Sustainable
+PROD00315,Center Lite,Apparel,349.1,2023-12-25,Ethical
+PROD00316,Charge Go,Home,467.39,2022-09-26,None
+PROD00317,Administration X,Financial Services,912.73,2023-02-13,Sustainable
+PROD00318,Single Lite,Apparel,615.34,2023-07-22,Sustainable
+PROD00319,Represent X,Financial Services,597.03,2025-06-07,Sustainable
+PROD00320,Collection Go,Financial Services,699.68,2023-07-11,None
+PROD00321,Manage Max,Financial Services,654.85,2023-11-01,None
+PROD00322,Already Plus,Home,610.65,2024-08-25,Recyclable
+PROD00323,Building Pro,Electronics,113.2,2024-12-25,None
+PROD00324,Short Lite,Home,456.33,2024-11-23,Sustainable
+PROD00325,Everybody Pro,Electronics,173.87,2023-05-17,Sustainable
+PROD00326,Else X,Home,921.63,2023-11-24,None
+PROD00327,Scene Plus,Home,235.12,2023-04-01,Recyclable
+PROD00328,Social Max,Home,64.21,2022-11-11,Ethical
+PROD00329,Country Go,Financial Services,789.91,2024-06-07,Recyclable
+PROD00330,Court Plus,Home,404.19,2023-02-08,Recyclable
+PROD00331,Rest Go,Home,923.73,2024-02-26,Recyclable
+PROD00332,Mean Plus,Home,740.13,2024-05-26,Recyclable
+PROD00333,Exactly X,Home,42.52,2023-09-28,None
+PROD00334,Consider Go,Apparel,184.62,2025-07-20,Recyclable
+PROD00335,Network Pro,Apparel,43.54,2024-06-04,Ethical
+PROD00336,Pm X,Electronics,584.78,2023-04-04,Recyclable
+PROD00337,Small Max,Financial Services,220.55,2024-05-01,Recyclable
+PROD00338,Case X,Electronics,961.46,2022-09-04,Sustainable
+PROD00339,Several Lite,Apparel,862.03,2025-07-27,Recyclable
+PROD00340,Start Go,Financial Services,507.17,2025-07-16,Recyclable
+PROD00341,Prepare Lite,Electronics,403.34,2022-08-22,Recyclable
+PROD00342,Like Lite,Financial Services,899.07,2023-03-10,Ethical
+PROD00343,Deal X,Electronics,628.73,2023-02-27,Ethical
+PROD00344,Issue Pro,Financial Services,569.19,2025-01-30,Sustainable
+PROD00345,Political Max,Apparel,716.92,2023-08-22,Recyclable
+PROD00346,Compare Lite,Apparel,446.36,2022-10-01,Recyclable
+PROD00347,Building Lite,Apparel,767.7,2024-11-12,Sustainable
+PROD00348,Director X,Financial Services,863.17,2023-10-31,None
+PROD00349,Lose Pro,Financial Services,279.58,2022-10-09,None
+PROD00350,Last Max,Apparel,414.65,2023-02-22,Sustainable
+PROD00351,Economic Lite,Financial Services,841.39,2024-02-25,None
+PROD00352,Side X,Financial Services,36.83,2024-09-09,Ethical
+PROD00353,Piece Plus,Financial Services,204.15,2025-03-04,Recyclable
+PROD00354,Consider Pro,Financial Services,113.07,2023-10-16,None
+PROD00355,Beat Plus,Home,888.59,2023-10-31,Recyclable
+PROD00356,Policy Lite,Financial Services,108.45,2024-12-08,Ethical
+PROD00357,Real X,Apparel,607.17,2023-06-12,None
+PROD00358,Edge Pro,Financial Services,403.21,2024-08-02,Recyclable
+PROD00359,There Plus,Electronics,412.33,2023-01-21,Ethical
+PROD00360,Improve Max,Apparel,22.87,2024-07-23,Sustainable
+PROD00361,Lay Lite,Home,849.65,2024-04-18,Sustainable
+PROD00362,Suffer Plus,Home,587.21,2024-05-10,Recyclable
+PROD00363,Big Max,Apparel,911.52,2025-05-14,Recyclable
+PROD00364,News Plus,Home,266.83,2023-07-08,Ethical
+PROD00365,Lead Pro,Home,43.89,2023-12-24,None
+PROD00366,Information Max,Electronics,415.32,2023-01-09,Recyclable
+PROD00367,Two Plus,Apparel,862.46,2022-08-25,Ethical
+PROD00368,Whole Lite,Apparel,765.97,2023-12-15,Sustainable
+PROD00369,Remember Plus,Apparel,570.12,2024-06-12,None
+PROD00370,Music X,Home,801.86,2023-02-06,Recyclable
+PROD00371,Tax X,Home,517.33,2025-07-23,None
+PROD00372,Back Go,Apparel,637.14,2023-03-02,Ethical
+PROD00373,Receive Max,Apparel,648.6,2023-01-18,Recyclable
+PROD00374,Unit Go,Apparel,530.43,2023-07-29,Sustainable
+PROD00375,Then Plus,Home,686.35,2023-05-18,None
+PROD00376,Great Go,Financial Services,126.57,2023-07-06,Recyclable
+PROD00377,By Plus,Apparel,76.5,2025-08-20,Recyclable
+PROD00378,Federal Max,Apparel,831.44,2023-07-28,Ethical
+PROD00379,Owner Max,Apparel,148.62,2025-01-28,Ethical
+PROD00380,Money Max,Home,875.15,2024-11-15,Recyclable
+PROD00381,Fill Lite,Financial Services,636.77,2024-10-08,Recyclable
+PROD00382,Purpose Plus,Apparel,915.27,2024-05-28,Recyclable
+PROD00383,Least Max,Financial Services,773.2,2023-04-22,Recyclable
+PROD00384,Bill Max,Apparel,174.62,2023-01-06,None
+PROD00385,Partner Pro,Home,99.43,2024-06-04,None
+PROD00386,Song Lite,Electronics,395.4,2025-05-17,Ethical
+PROD00387,Phone Lite,Financial Services,916.36,2023-11-12,None
+PROD00388,Hand Pro,Financial Services,570.74,2024-11-26,Recyclable
+PROD00389,Check Max,Home,954.55,2025-01-12,Sustainable
+PROD00390,Spend Pro,Financial Services,222.79,2022-11-05,Sustainable
+PROD00391,Production Lite,Financial Services,170.39,2024-06-07,None
+PROD00392,Race Pro,Electronics,501.4,2022-10-02,Recyclable
+PROD00393,Impact Pro,Apparel,627.1,2025-04-22,Recyclable
+PROD00394,Three Plus,Electronics,84.39,2024-07-03,None
+PROD00395,The Go,Electronics,707.88,2023-06-02,Recyclable
+PROD00396,Campaign Plus,Electronics,253.94,2024-08-13,None
+PROD00397,Include Plus,Electronics,12.32,2025-02-07,None
+PROD00398,Despite Go,Apparel,594.33,2023-10-10,Ethical
+PROD00399,Operation Lite,Financial Services,809.36,2024-04-21,None
+PROD00400,Policy Plus,Electronics,950.73,2023-08-04,Recyclable
+PROD00401,Central Go,Home,95.84,2023-04-25,None
+PROD00402,Control Max,Home,734.9,2025-06-12,None
+PROD00403,Safe X,Home,726.86,2023-05-21,Recyclable
+PROD00404,Fact X,Financial Services,257.17,2024-09-21,Recyclable
+PROD00405,Prove Max,Home,696.24,2023-09-16,Sustainable
+PROD00406,Loss Go,Apparel,49.03,2024-08-07,None
+PROD00407,Determine Pro,Home,999.36,2023-09-01,Recyclable
+PROD00408,Every Pro,Apparel,916.33,2025-05-15,Sustainable
+PROD00409,At Plus,Electronics,733.71,2023-11-27,Sustainable
+PROD00410,Less Pro,Financial Services,971.35,2024-03-17,None
+PROD00411,Positive Pro,Apparel,747.61,2024-08-09,Sustainable
+PROD00412,Low Pro,Home,325.91,2024-08-08,None
+PROD00413,Several Plus,Electronics,653.67,2025-03-05,Ethical
+PROD00414,Thought Go,Financial Services,129.36,2023-07-15,Sustainable
+PROD00415,Notice Go,Electronics,534.96,2024-05-19,Recyclable
+PROD00416,Wind Pro,Home,74.7,2022-10-25,Ethical
+PROD00417,Explain Plus,Electronics,543.02,2025-06-16,Recyclable
+PROD00418,Media Plus,Electronics,629.63,2024-02-18,None
+PROD00419,Test Plus,Apparel,877.9,2023-12-16,Recyclable
+PROD00420,Woman Go,Home,871.4,2023-02-16,Sustainable
+PROD00421,Similar Pro,Home,193.62,2025-05-22,Ethical
+PROD00422,Leave X,Financial Services,800.8,2023-12-05,None
+PROD00423,East Plus,Financial Services,62.16,2022-11-26,Sustainable
+PROD00424,Nice Lite,Apparel,485.08,2023-06-12,Recyclable
+PROD00425,Mission Lite,Financial Services,278.97,2025-01-28,Ethical
+PROD00426,Style Go,Apparel,423.59,2024-10-01,Recyclable
+PROD00427,Drug Plus,Electronics,734.95,2024-02-11,Sustainable
+PROD00428,Trial Pro,Electronics,361.08,2023-03-08,Ethical
+PROD00429,Machine X,Financial Services,718.4,2025-02-10,Recyclable
+PROD00430,Sit X,Financial Services,27.7,2023-09-05,None
+PROD00431,Society Plus,Electronics,118.37,2022-09-03,Ethical
+PROD00432,Police Pro,Financial Services,226.07,2025-06-20,None
+PROD00433,Best Max,Electronics,266.39,2023-02-19,Recyclable
+PROD00434,Draw Plus,Home,880.33,2023-02-19,None
+PROD00435,Million X,Home,904.69,2023-10-17,None
+PROD00436,Until Pro,Home,991.26,2023-04-07,Ethical
+PROD00437,Save X,Financial Services,839.45,2024-10-26,Ethical
+PROD00438,Able Lite,Home,517.56,2024-12-08,Ethical
+PROD00439,Project Lite,Apparel,390.25,2023-12-17,Sustainable
+PROD00440,Real Lite,Apparel,781.79,2022-12-15,Ethical
+PROD00441,Be Go,Electronics,633.48,2023-09-02,Ethical
+PROD00442,Each Max,Electronics,928.47,2025-04-03,None
+PROD00443,Treatment X,Electronics,267.63,2025-03-02,Recyclable
+PROD00444,Tell Go,Apparel,699.06,2023-02-02,Sustainable
+PROD00445,Key Lite,Financial Services,468.75,2023-08-12,Recyclable
+PROD00446,Peace Pro,Electronics,541.6,2024-03-08,Recyclable
+PROD00447,Happen Pro,Apparel,861.53,2025-08-11,Recyclable
+PROD00448,Parent Pro,Financial Services,272.94,2023-03-04,Sustainable
+PROD00449,In X,Electronics,53.93,2023-04-23,None
+PROD00450,Personal Lite,Apparel,811.42,2023-06-03,Recyclable
+PROD00451,Body X,Electronics,737.86,2024-02-01,Ethical
+PROD00452,Page Plus,Financial Services,378.96,2022-08-23,Ethical
+PROD00453,Reveal Lite,Electronics,58.3,2025-06-25,Recyclable
+PROD00454,Central Lite,Electronics,227.98,2023-07-16,Recyclable
+PROD00455,Customer Lite,Electronics,991.56,2023-03-19,Sustainable
+PROD00456,Everyone Lite,Electronics,485.78,2023-07-30,Recyclable
+PROD00457,State X,Apparel,575.61,2025-03-16,Recyclable
+PROD00458,Network X,Financial Services,570.07,2024-06-16,Ethical
+PROD00459,Stage Go,Apparel,526.05,2023-08-11,None
+PROD00460,Example Pro,Financial Services,852.08,2023-01-16,None
+PROD00461,Education Go,Electronics,340.67,2025-04-21,Ethical
+PROD00462,News Lite,Electronics,683.34,2024-09-28,Recyclable
+PROD00463,Card X,Apparel,197.33,2024-02-18,None
+PROD00464,Area Lite,Electronics,873.13,2022-09-12,Sustainable
+PROD00465,Character Go,Home,15.09,2025-05-06,None
+PROD00466,Role Go,Electronics,746.07,2023-07-26,Sustainable
+PROD00467,Tv X,Financial Services,560.62,2025-07-22,None
+PROD00468,Blood X,Financial Services,16.32,2023-09-27,Ethical
+PROD00469,Particular Plus,Apparel,333.17,2024-02-26,Recyclable
+PROD00470,Red Lite,Financial Services,267.21,2024-09-12,Recyclable
+PROD00471,Performance Go,Financial Services,820.49,2023-04-28,Sustainable
+PROD00472,Down Pro,Home,763.42,2024-08-14,Recyclable
+PROD00473,Open Max,Financial Services,841.72,2023-01-17,Ethical
+PROD00474,History Lite,Home,932.71,2022-11-19,Sustainable
+PROD00475,Lawyer Max,Financial Services,182.02,2023-04-30,None
+PROD00476,Several Lite,Financial Services,307.95,2025-01-05,None
+PROD00477,Structure X,Apparel,711.49,2023-02-06,Recyclable
+PROD00478,Believe Go,Apparel,624.71,2025-01-10,Sustainable
+PROD00479,Law Pro,Apparel,990.25,2024-06-27,Recyclable
+PROD00480,Strong Go,Financial Services,752.16,2025-08-09,Sustainable
+PROD00481,Establish Plus,Electronics,389.78,2025-01-05,Sustainable
+PROD00482,Material Lite,Electronics,330.37,2025-07-25,Recyclable
+PROD00483,Stock Go,Home,259.98,2024-06-02,Sustainable
+PROD00484,Future X,Apparel,280.89,2022-08-29,None
+PROD00485,Born Go,Electronics,111.17,2024-07-01,None
+PROD00486,Education Pro,Home,796.86,2024-10-11,Recyclable
+PROD00487,Real X,Financial Services,841.55,2024-01-24,None
+PROD00488,Determine Max,Financial Services,657.97,2023-05-06,Ethical
+PROD00489,Center X,Electronics,963.6,2023-12-24,Sustainable
+PROD00490,Gas Lite,Electronics,944.18,2023-10-05,Recyclable
+PROD00491,Suddenly Lite,Home,964.88,2022-12-02,None
+PROD00492,Really Lite,Electronics,984.14,2023-08-17,Recyclable
+PROD00493,Provide Lite,Financial Services,727.18,2022-12-13,None
+PROD00494,Though Pro,Home,40.82,2024-03-25,Recyclable
+PROD00495,Two Max,Financial Services,567.12,2024-06-11,Recyclable
+PROD00496,Walk Pro,Home,968.51,2022-11-16,Sustainable
+PROD00497,Turn Pro,Electronics,100.25,2023-01-13,Sustainable
+PROD00498,Popular Plus,Home,846.34,2023-05-03,None
+PROD00499,Several X,Home,798.83,2024-10-25,Ethical
+PROD00500,Available Lite,Financial Services,921.64,2024-03-13,Recyclable

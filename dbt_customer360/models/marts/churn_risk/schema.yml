@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: churn_risk
+    description: >
+      Flags customers at risk of churn based on inactivity, low engagement, and support friction.
+      Includes churn_risk_score (range: 0-3) and churn_flag (boolean).
+
+    tags: ["churn", "risk", "customer360", "retention"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier for each customer
+        tests:
+          - not_null
+          - unique
+
+      - name: churn_risk_score
+        description: "Sum of churn signals (range: 0-3)"
+        tests:
+          - not_null
+
+      - name: churn_flag
+        description: "True if 2 or more churn signals are triggered"
+        tests:
+          - not_null
+
+      - name: inactivity_flag
+        description: "True if no activity in last 90 days"
+
+      - name: low_engagement_flag
+        description: "True if engagement_score < 10"
+
+      - name: support_friction_flag
+        description: "True if resolution_rate < 0.5"

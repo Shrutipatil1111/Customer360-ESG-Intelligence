@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: customer_lifecycle
+    description: >
+      Tracks customer tenure, transaction history, and retention stage
+      based on recency and frequency of activity.
+
+    tags: ["customer360", "lifecycle", "retention"]
+    meta:
+      owner: shruti@yourdomain.com
+      maturity: high
+
+    columns:
+      - name: customer_id
+        description: Unique identifier
+        tests:
+          - not_null
+          - unique
+
+      - name: first_transaction_date
+        description: Date of first recorded transaction
+
+      - name: last_transaction_date
+        description: Date of most recent transaction
+
+      - name: days_since_last
+        description: Days since last transaction
+
+      - name: lifecycle_stage
+        description: Retention classification based on recency
+        tests:
+          - accepted_values:
+              values: ["Active", "At Risk", "Dormant", "Churned"]
